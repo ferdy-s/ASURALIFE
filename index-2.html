@@ -1,0 +1,1660 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Link of CSS files -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="assets/css/aos.css" />
+    <link rel="stylesheet" href="assets/css/remixicon.css" />
+    <link rel="stylesheet" href="assets/css/header.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/dark-theme.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <title>SECURE.in - Secure Your Life</title>
+    <link rel="icon" type="image/png" href="assets/img/favicon-health.png" />
+  </head>
+
+  <body>
+    <!--  Preloader Start -->
+    <div class="preloader-area style-two" id="preloader">
+      <div class="spinner"></div>
+    </div>
+    <!--  Preloader End -->
+
+    <!-- Theme Switcher Start -->
+    <div class="switch-theme-mode">
+      <label id="switch" class="switch">
+        <input type="checkbox" onchange="toggleTheme()" id="slider" />
+        <span class="slider round"></span>
+      </label>
+    </div>
+    <!-- Theme Switcher End -->
+
+    <!-- Custom Cursor -->
+    <div class="cursor style-two"></div>
+    <div class="cursor-inner style-two"></div>
+
+    <!-- Navbar Area Start -->
+    <div class="navbar-area style-two bg-white position-relative" id="navbar">
+      
+        <div class="navbar-top bg-revolver">
+          <div class="container-fluid">
+            <div class="row align-items-center">
+              <div class="col-lg-5 text-lg-start text-center mb-md-15">
+                <ul class="contact-info list-unstyled mb-0">
+                  <li class="d-inline-block text-para">
+                    <i class="ri-phone-fill"></i
+                    ><a href="tel:12152231527">(021) 223-1527</a> to get a
+                    quote
+                  </li>
+                </ul>
+              </div>
+              <div class="col-lg-7">
+                <div
+                  class="d-flex flex-wrap align-items-center justify-content-lg-end justify-content-center"
+                >
+                  <ul
+                    class="contact-info list-unstyled text-md-start text-center mb-0"
+                  >
+                    <li class="d-inline-block text-para">
+                      <i class="ri-time-line"></i>Opening Hour : 10:00am - 8:00
+                      pm
+                    </li>
+                  </ul>
+                  <div class="select_lang position-relative">
+                    <i class="ri-global-line"></i>
+                    <select class="border-0 text-para">
+                      <option value="1">En</option>
+                      <option value="2">Ar</option>
+                      <option value="3">Fr</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="container-fluid d-flex justify-content-between align-items-center"
+        >
+          <a href="index.html" class="logo d-lg-block d-lg-none">
+            <img
+              src="assets/img/Logo_Biru.png"
+              alt="Logo"
+              class="logo-light"
+            />
+            <img
+              src="assets/img/Logo_Putih.png"
+              alt="Logo"
+              class="logo-dark"
+            />
+          </a>
+          <div class="menu-area">
+            <div class="overlay"></div>
+            <nav class="menu">
+              <div class="menu-mobile-header">
+                <button
+                  type="button"
+                  class="menu-mobile-arrow bg-transparent border-0"
+                >
+                  <i class="ri-arrow-left-s-line"></i>
+                </button>
+                <div class="menu-mobile-title"></div>
+                <button
+                  type="button"
+                  class="menu-mobile-close bg-transparent border-0"
+                >
+                  <i class="ri-close-line"></i>
+                </button>
+              </div>
+              
+              <ul class="menu-section p-0 mb-0">
+                <li class="menu-item-has-children">
+                     <!-- Tambahkan spasi di antara logo -->
+                     <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <!-- 3 spasi non-breaking -->
+                                 
+                  <a href="index-2.html" class="active">Home</a>
+                </li>
+                <li class="menu-item-has-children">
+                  <a href="about-us.html">About</a>
+                </li>
+                <li class="menu-item-has-children">
+                  <a href="make-a-claim.html"
+                    >claim</i></a>
+                </li>
+                <li class="menu-item-has-children">
+                  <a href="team.html"
+                    >Agen</i></a>
+                </li>
+                <li class="menu-item-has-children">
+                  <a href="faq.html">Blog</a>
+                </li>
+                <li><a href="contact-us.html">Contact</a></li>
+              </ul>
+            </nav>
+            <!-- "Start" Bottom mobile navigation ala ala apps mobile -->
+            <nav class="navbar navbar-dark bg-primary navbar-expand fixed-bottom d-md-none d-lg-none d-xl-none">
+              <ul class="navbar-nav nav-justified w-100">
+                <li class="nav-item">
+                  <a href="#" class="nav-link text-center">
+                    <i class="fas fa-home fa-lg"></i>
+                    <span class="d-block small">Home</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link text-center">
+                    <i class="fas fa-box fa-lg"></i>
+                    <span class="d-block small">Produk</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link text-center">
+                    <i class="fas fa-file-alt fa-lg"></i>
+                    <span class="d-block small">Klaim</span>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link text-center">
+                    <i class="fas fa-envelope fa-lg"></i>
+                    <span class="d-block small">Kontak</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+<style>
+  .navbar {
+    border-radius: 40px 40px 0 0; /* Membuat sisi atas kiri dan kanan melengkung */
+    box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1); /* Memberikan efek bayangan */
+    overflow: hidden; /* Menghilangkan bagian luar elemen jika melengkung */
+  }
+  
+  .navbar-nav .nav-item .nav-link {
+    color: #ffffff; /* Warna teks dan ikon */
+    transition: all 0.3s ease; /* Efek transisi saat hover */
+  }
+  
+  .navbar-nav .nav-item .nav-link:hover {
+    color: #ffdd57; /* Warna saat hover */
+    background-color: rgba(255, 255, 255, 0.2); /* Background saat hover */
+    border-radius: 10px; /* Efek sedikit melengkung pada item */
+  }
+  
+  .navbar-dark.bg-info {
+    background: #007bff; /* Warna biru info default */
+  }
+  
+</style>            
+<!-- "End" Bottom mobile navigation ala ala apps mobile -->
+          </div>
+          <a href="index.html" class="navbar-brand d-lg-block mx-auto md-none">
+            <img
+              src="assets/img/Logo_Biru_Atas.png"
+              alt="Logo"
+              class="logo-light"
+            />
+            <img
+              src="assets/img/Logo_Putih_Atas.png"
+              alt="Logo"
+              class="logo-dark"
+            />
+          </a>
+          <div
+            class="other-options d-flex flex-wrap align-items-center justify-content-end"
+          >
+            <div class="option-item md-none">
+              <ul class="social-profile style-one list-unstyled mb-0">
+                <li>
+                  <a
+                    href="https://www.facebook.com/"
+                    target="_blank"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-facebook-fill"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.linkedin.com/"
+                    target="_blank"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-linkedin-fill"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.instagram.com/"
+                    target="_blank"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-instagram-fill"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="https://x.com/?lang=en"
+                    target="_blank"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-twitter-x-line"></i
+                  ></a>
+                </li>
+              </ul>
+            </div>
+            <div class="option-item">
+              <a href="insurance-details.html" class="btn style-two md-none"
+                >Get A Quote
+              </a>
+              <button
+                type="button"
+                class="search-btn p-0 bg-transparent border-0 d-lg-none"
+                data-bs-toggle="modal"
+                data-bs-target="#searchModal"
+              >
+                <i class="ri-search-2-line"></i>
+              </button>
+            </div>
+            <div class="option-item d-lg-none">
+              <button type="button" class="menu-mobile-trigger">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+   
+    <!-- Navbar Area End-->
+
+    <!-- Sidebar Start-->
+    <div
+      class="sidebar-wrap offcanvas offcanvas-end border-0"
+      data-bs-backdrop="static"
+      tabindex="-1"
+      id="sidebar-area"
+    >
+      <div class="offcanvas-header">
+        <button
+          type="button"
+          class="close-btn bg-title d-flex flex-column align-items-center justify-content-center rounded-circle p-0 border-0"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        >
+          <i class="ri-close-line"></i>
+        </button>
+      </div>
+      <div class="offcanvas-body position-relative z-1">
+        <img
+          src="assets/img/shape-4.png"
+          alt="Shape"
+          class="sidebar-shape position-absolute bottom-0 end-0 z-n1"
+        />
+        <a href="index-5.html" class="logo d-block mb-10">
+          <img
+            src="assets/img/logo-health-insurance-2.png"
+            alt="Logo"
+            class="logo-light"
+          />
+          <img
+            src="assets/img/logo-health-insurance-white.png"
+            alt="Logo"
+            class="logo-dark"
+          />
+        </a>
+        <p>
+          Insurance is a financial arrangement that provides protection and
+          peace of mind by transferring risk from individuals or businesses to
+          insurance companies.
+        </p>
+        <div class="ceo-info-wrap d-flex flex-wrap align-items-center mb-50">
+          <div class="ceo-img rounded-circle">
+            <img src="assets/img/ceo.png" alt="ceo" class="rounded-circle" />
+          </div>
+          <div class="ceo-info">
+            <h6 class="fs-16 text-title mb-0 lh-1">Robert Renteria</h6>
+            <span class="fs-14 text-para">Founder & CEO</span>
+          </div>
+        </div>
+        <h4 class="fs-20 mb-20">Get In Touch</h4>
+        <div class="contact-info-wrap mb-45">
+          <div class="contact-item">
+            <span class="d-block fw-medium text-red lh-1">Call us: </span>
+            <a href="12152231527">+1 (215) 223-1527</a>
+          </div>
+          <div class="contact-item">
+            <span class="d-block fw-medium text-red lh-1">Email: </span>
+            <a
+              href="/cdn-cgi/l/email-protection#01727471716e73754172646674736e2f626e6c"
+              ><span
+                class="__cf_email__"
+                data-cfemail="d3a0a6a3a3bca1a793a0b6b4a6a1bcfdb0bcbe"
+                >[email&#160;protected]</span
+              ></a
+            >
+          </div>
+          <div class="contact-item">
+            <span class="d-block fw-medium text-red lh-1">Address: </span>
+            <p class="mb-0">23 Wexham Road Yain15 8YE, USA</p>
+          </div>
+          <div class="contact-item">
+            <span class="d-block fw-medium text-red lh-1"
+              >Opening Hour: <span class="text-para">10:00am - 8:00 pm</span>
+            </span>
+          </div>
+        </div>
+        <h4 class="fs-20 mb-25">Follow Us:</h4>
+        <ul class="social-profile style-two list-unstyled mb-0">
+          <li>
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+              ><i class="ri-facebook-fill"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+              ><i class="ri-linkedin-fill"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+              ><i class="ri-instagram-fill"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="https://x.com/?lang=en"
+              target="_blank"
+              class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+              ><i class="ri-twitter-x-line"></i
+            ></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <!-- Sidebar End-->
+
+    <!-- Start Search Modal -->
+    <div
+      class="modal fade searchModal"
+      id="searchModal"
+      data-bs-backdrop="static"
+      data-bs-keyboard="false"
+      tabindex="-1"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <form>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Search here...."
+            />
+            <button type="submit"><i class="ri-search-2-line"></i></button>
+          </form>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          >
+            <i class="ri-close-large-line"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- End Search Modal -->
+
+    <!-- Hero Section Start -->
+    <div class="hero-wrap style-two position-relative index-1 overflow-hidden">
+      <img
+        src="assets/img/hero/text-shape-3.png"
+        alt="Shape"
+        class="hero-text-shape position-absolute z-0"
+      />
+      <img
+        src="assets/img/hero/overlay-shape.png"
+        alt="Shape"
+        class="hero-overlay position-absolute z-n1"
+      />
+      <div class="container">
+        <h1
+          class="hero-title text-center text-titleTwo fw-bold"
+          data-aos="fade-up"
+          data-aos-duration="1200"
+          data-aos-delay="200"
+        >
+        Asuransi Kesehatan untuk Masa Depan yang Tersayang
+      </h1>
+        <div class="row align-items-end">
+          <div class="col-md-3">
+            <div class="hero-text-box">
+              <p class="mb-0">
+                Keamanan medis dan finansial adalah bentuk kasih sayang terdalam. Secure.in bantu kamu jaga mereka yang tercinta. #KlaimSehatmu sebelum terlambat.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 ps-xxl-3 pe-xxl-0">
+            <div
+              class="hero-img-wrap position-relative"
+              data-aos="fade-up"
+              data-aos-duration="1200"
+              data-aos-delay="400"
+            >
+              <img
+                src="assets/img/hero/hero-img-1.png"
+                alt="Image"
+                class="hero-img"
+              />
+              <div
+                class="hero-ratings d-flex align-items-center justify-content-center me-xl-auto mx-auto"
+              >
+                <img src="assets/img/hero/trustpilot.svg" alt="Trustpilot" />
+                <ul class="list-unstyled mb-0 d-flex align-items-center">
+                  <li><img src="assets/img/hero/star-1.svg" alt="Star" /></li>
+                  <li><img src="assets/img/hero/star-1.svg" alt="Star" /></li>
+                  <li><img src="assets/img/hero/star-1.svg" alt="Star" /></li>
+                  <li><img src="assets/img/hero/star-1.svg" alt="Star" /></li>
+                  <li><img src="assets/img/hero/star-1.svg" alt="Star" /></li>
+                </ul>
+                <span class="text-white">(1254 ulasan)</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 text-end pe-xxl-0">
+            <a
+              class="circle-text-wrap position-relative d-flex flex-column align-items-center justify-content-center rounded-circle ms-lg-auto mx-auto"
+              href="contact-us.html"
+            >
+              <img
+                src="assets/img/hero/circle-text-5.svg"
+                alt="Circle Text"
+                class="rotate"
+              />
+              <span
+                class="d-inline-flex flex-column align-items-center justify-content-center rounded-circle text-white transition"
+                ><i class="ri-arrow-right-up-line"></i
+              ></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Hero Section End -->
+
+    <!-- Scrolling Text Start -->
+    <div class="move-text-wrap position-relative bg-blue overflow-hidden">
+      <ul class="moving-text style-one list-unstyled mb-0">
+        <li class="position-relative fw-medium text-white">
+          Asuransi Kesehatan Individu
+        </li>
+        <li class="position-relative fw-medium text-white">
+          Asuransi Kesehatan Keluarga
+        </li>
+        <li class="position-relative fw-medium text-white">
+          Asuransi Kesehatan Kelompok
+        </li>
+        <li class="position-relative fw-medium text-white">
+          Asuransi Kesehatan Jangka Pendek
+        </li>
+        <li class="position-relative fw-medium text-white">
+          Asuransi Kesehatan Kritis
+        </li>
+        <li class="position-relative fw-medium text-white">
+          Asuransi Kesehatan Internasional
+        </li>
+      </ul>
+    </div>
+    <!-- Scrolling Text End -->
+
+    <!-- Feature Section Start -->
+    <div class="container pt-100 pb-70">
+      <div class="row justify-content-center">
+        <div
+          class="col-xl-4 col-md-6"
+          data-aos="fade-up"
+          data-aos-duration="1200"
+          data-aos-delay="200"
+        >
+          <div class="feature-card style-two bg-gray round-15 mb-30 transition">
+            <div class="feature-img position-relative round-10 overflow-hidden">
+              <img
+                src="assets/img/feature/feature-2.png"
+                alt="Feature Image"
+                class="round-10 transition"
+              />
+              <span
+                class="feature-icon d-flex flex-column align-items-center justify-content-end position-absolute bottom-0 bg-white"
+                ><img
+                  src="assets/img/icons/finance-policy.svg"
+                  alt="Finance Icon"
+              /></span>
+            </div>
+            <h3 class="text-titleTwo fs-24">Perlindungan Finansial</h3>
+            <p class="mb-0">
+              Asuransi kesehatan membantu meringankan beban finansial yang
+              terkait dengan biaya medis.
+            </p>
+          </div>
+        </div>
+        <div
+          class="col-xl-4 col-md-6"
+          data-aos="fade-up"
+          data-aos-duration="1200"
+          data-aos-delay="300"
+        >
+          <div class="feature-card style-two bg-gray round-15 mb-30 transition">
+            <div class="feature-img position-relative round-10 overflow-hidden">
+              <img
+                src="assets/img/feature/feature-1.png"
+                alt="Feature Image"
+                class="round-10 transition"
+              />
+              <span
+                class="feature-icon d-flex flex-column align-items-center justify-content-end position-absolute bottom-0 bg-white"
+                ><img src="assets/img/icons/prevention.svg" alt="Finance Icon"
+              /></span>
+            </div>
+            <h3 class="text-titleTwo fs-24">Perawatan Pencegahan</h3>
+            <p class="mb-0">
+              Paket asuransi kesehatan yang menawarkan cakupan untuk layanan
+              pencegahan seperti vaksinasi.
+            </p>
+          </div>
+        </div>
+        <div
+          class="col-xl-4 col-md-6"
+          data-aos="fade-up"
+          data-aos-duration="1200"
+          data-aos-delay="400"
+        >
+          <div class="feature-card style-two bg-gray round-15 mb-30 transition">
+            <div class="feature-img position-relative round-10 overflow-hidden">
+              <img
+                src="assets/img/feature/feature-3.png"
+                alt="Feature Image"
+                class="round-10 transition"
+              />
+              <span
+                class="feature-icon d-flex flex-column align-items-center justify-content-end position-absolute bottom-0 bg-white"
+                ><img src="assets/img/icons/call.svg" alt="Finance Icon"
+              /></span>
+            </div>
+            <h3 class="text-titleTwo fs-24">Dukungan Darurat</h3>
+            <p class="mb-0">
+              Dalam kasus penyakit atau kecelakaan tak terduga, asuransi
+              kesehatan mencakup layanan darurat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Feature Section End -->
+
+    <!-- About Us Section Start -->
+    <div class="about-wrap style-one pb-100">
+      <div class="container">
+        <div class="row align-items-center">
+          <div
+            class="col-lg-6"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="200"
+          >
+            <div class="about-img mb-md-25">
+              <img src="assets/img/about/about-1.1.png" alt="About Us" />
+            </div>
+          </div>
+          <div class="col-lg-6 ps-xxl-13">
+            <div
+              class="about-content"
+              data-aos="fade-up"
+              data-aos-duration="1200"
+              data-aos-delay="300"
+            >
+              <div class="section-title style-two">
+                <span class="fw-medium text-titleTwo d-block"
+                  >Tentang Secure.in</span
+                >
+                <h2 class="text-titleTwo mb-10">
+                  Selama 30 tahun, kami telah berdedikasi untuk memberikan perlindungan terbaik bagi masyarakat.
+
+                </h2>
+              </div>
+              <p>
+                Kami paham bahwa asuransi kesehatan adalah kunci untuk layanan medis berkualitas dengan biaya terjangkau. Lindungi keluarga Anda sekarang dengan perlindungan maksimal dari Secure.in.
+
+              </p>
+              <div class="about-btn d-flex flex-wrap align-items-center">
+                <a href="about-us.html" class="btn style-two">Telepon :</a>
+                <span
+                  >
+                  <a href="tel:12152231527" class="link fw-semibold fs-xxl-20"
+                    >+1 (215) 223-1527</a
+                  >
+                  untuk mendapatkan penawaran
+
+</span
+                >
+              </div>
+              <div
+                class="counter-card-wrap d-flex flex-wrap justify-content-between"
+              >
+                <div
+                  class="counter-card bg-gray text-center round-15 transition"
+                >
+                  <h4 class="text-astral fw-bold mb-0">
+                    <span class="counter">2</span>K+
+                  </h4>
+                  <p class="fs-xxl-18 mb-0">Mitra Asuransi
+                  </p>
+                </div>
+                <div
+                  class="counter-card bg-gray text-center round-15 transition"
+                >
+                  <h4 class="text-astral fw-bold mb-0">
+                    <span class="counter">25</span>+
+                  </h4>
+                  <p class="fs-xxl-18 mb-0">Penghargaan Internasional</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- About Us Section End -->
+
+    <!-- Benefit Of Insurance Start -->
+    <div class="benefit-wrap style-two bg-athens position-relative z-1 pt-100">
+      <div class="container">
+        <div class="row">
+          <div class="col-xxl-11">
+            <div class="section-title style-two mb-40">
+              <span
+                class="fw-medium text-titleTwo d-block"
+                data-aos="fade-up"
+                data-aos-duration="1200"
+                data-aos-delay="200"
+                >Penawaran Menarik</span
+              >
+              <h2 class="text-titleTwo mb-10 title-ani">
+                Secure.in memberikan jaminan kesehatan dan finansial untuk individu serta keluarga dengan berbagai penawaran harga menarik.
+
+              </h2>
+            </div>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div
+            class="col-xxl-2 col-xl-2 col-lg-3 col-md-4 col-sm-6"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="200"
+          >
+            <div
+              class="benefit-card style-two position-relative text-center bg-white round-10 mb-30 overflow-hidden transition"
+            >
+              <span
+                class="benefit-counter bg-one d-flex flex-column align-items-center justify-content-center rounded-circle position-absolute text-white fs-24 fw-semibold transition"
+                >01</span
+              >
+              <h3 class="fs-24 lh-30 text-titleTwo mb-0">
+                Harga Terjangkau
+              </h3>
+            </div>
+          </div>
+          <div
+            class="col-xxl-2 col-xl-2 col-lg-3 col-md-4 col-sm-6"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="300"
+          >
+            <div
+              class="benefit-card style-two position-relative text-center bg-white round-10 mb-30 overflow-hidden transition"
+            >
+              <span
+                class="benefit-counter bg-two d-flex flex-column align-items-center justify-content-center rounded-circle position-absolute text-white fs-24 fw-semibold transition"
+                >02</span
+              >
+              <h3 class="fs-24 lh-30 text-titleTwo mb-0">
+                Diskon Pendaftaran
+              </h3>
+            </div>
+          </div>
+          <div
+            class="col-xxl-2 col-xl-2 col-lg-3 col-md-4 col-sm-6"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="400"
+          >
+            <div
+              class="benefit-card style-two position-relative text-center bg-white round-10 mb-30 overflow-hidden transition"
+            >
+              <span
+                class="benefit-counter bg-three d-flex flex-column align-items-center justify-content-center rounded-circle position-absolute text-white fs-24 fw-semibold transition"
+                >03</span
+              >
+              <h3 class="fs-24 lh-30 text-titleTwo mb-0">
+                Cashback Klaim
+              </h3>
+            </div>
+          </div>
+          <div
+            class="col-xxl-2 col-xl-2 col-lg-3 col-md-4 col-sm-6"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="500"
+          >
+            <div
+              class="benefit-card style-two position-relative text-center bg-white round-10 mb-30 overflow-hidden transition"
+            >
+              <span
+                class="benefit-counter bg-four d-flex flex-column align-items-center justify-content-center rounded-circle position-absolute text-white fs-24 fw-semibold transition"
+                >04</span
+              >
+              <h3 class="fs-24 lh-30 text-titleTwo mb-0">Konsultasi Gratis</h3>
+            </div>
+          </div>
+          <div
+            class="col-xxl-2 col-xl-2 col-lg-3 col-md-4 col-sm-6"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="600"
+          >
+            <div
+              class="benefit-card style-two position-relative text-center bg-white round-10 mb-30 overflow-hidden transition"
+            >
+              <span
+                class="benefit-counter bg-five d-flex flex-column align-items-center justify-content-center rounded-circle position-absolute text-white fs-24 fw-semibold transition"
+                >05</span
+              >
+              <h3 class="fs-24 lh-30 text-titleTwo mb-0">Promo Bundle</h3>
+            </div>
+          </div>
+          <div
+            class="col-xxl-2 col-xl-2 col-lg-3 col-md-4 col-sm-6"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="700"
+          >
+            <div
+              class="benefit-card style-two position-relative text-center bg-white round-10 mb-30 overflow-hidden transition"
+            >
+              <span
+                class="benefit-counter bg-six d-flex flex-column align-items-center justify-content-center rounded-circle position-absolute text-white fs-24 fw-semibold transition"
+                >06</span
+              >
+              <h3 class="fs-24 lh-30 text-titleTwo mb-0">
+                Reward Premi
+              </h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Benefit Of Insurance End -->
+
+    <!-- Service Section Start -->
+    <div class="service-wrap bg-tealBlue pt-70 pb-100">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 offset-lg-2">
+            <div
+              class="section-title style-two text-center mb-40 position-relative z-1"
+            >
+              <img
+                src="assets/img/shape-6.png"
+                alt="Shape"
+                class="section-title-shape position-absolute bounce"
+              />
+              <span
+                class="fw-medium text-white d-block"
+                data-aos="fade-up"
+                data-aos-duration="1200"
+                data-aos-delay="200"
+                >Layanan Unggulan</span
+              >
+              <h2 class="text-white mb-0 title-ani">
+                Layanan asuransi kesehatan kami dirancang untuk memenuhi seluruh kebutuhan Anda.
+              </h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="service-slider-two swiper">
+        <div class="swiper-wrapper align-items-center">
+          <div class="swiper-slide">
+            <div
+              class="service-card style-two position-relative round-15 transition"
+            >
+              <img
+                src="assets/img/services/cakupan_biaya.png"
+                alt="Service"
+                class="round-15"
+              />
+              <div class="service-info transition">
+                <h3>
+                  <a
+                    href="service-details.html"
+                    class="text-blue hover-anim-blue"
+                    >Cakupan Biaya Medis</a
+                  >
+                </h3>
+                <p class="text-titleTwo mb-0">
+                  Layanan ini mencakup berbagai biaya pengobatan dan obat resep.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div
+              class="service-card style-two position-relative round-15 transition"
+            >
+              <img
+                src="assets/img/services/biayaoprasional_kritis.png"
+                alt="Service"
+                class="round-15"
+              />
+              <div class="service-info transition">
+                <h3>
+                  <a
+                    href="service-details.html"
+                    class="text-blue hover-anim-blue"
+                    >Biaya Operasi Kritis</a
+                  >
+                </h3>
+                <p class="text-titleTwo mb-0">
+                  Dapatkan perlindungan finansial untuk operasi penting dan
+                  mendesak.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div
+              class="service-card style-two position-relative round-15 transition"
+            >
+              <img
+                src="assets/img/services/service-8.jpg"
+                alt="Service"
+                class="round-15"
+              />
+              <div class="service-info transition">
+                <h3>
+                  <a
+                    href="service-details.html"
+                    class="text-blue hover-anim-blue"
+                    >Asuransi Kesehatan Pedicare</a
+                  >
+                </h3>
+                <p class="text-titleTwo mb-0">
+                  Layanan kesehatan khusus untuk perawatan anak dan keluarga.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div
+              class="service-card style-two position-relative round-15 transition"
+            >
+              <img
+                src="assets/img/services/dukungan.png"
+                alt="Service"
+                class="round-15"
+              />
+              <div class="service-info transition">
+                <h3>
+                  <a
+                    href="service-details.html"
+                    class="text-blue hover-anim-blue"
+                    >Dukungan Medis Darurat</a
+                  >
+                </h3>
+                <p class="text-titleTwo mb-0">
+                  Kami siap membantu Anda di saat-saat darurat dengan
+                  perlindungan menyeluruh.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-btn-wrap position-relative">
+          <div
+            class="slider-btn style-one d-flex flex-wrap align-items-center justify-content-between"
+          >
+            <div
+              class="prev-btn service-prev d-flex flex-column align-items-center justify-content-center rounded-circle"
+            >
+              <i class="ri-arrow-left-line"></i>
+            </div>
+            <div
+              class="next-btn service-next d-flex flex-column align-items-center justify-content-center rounded-circle"
+            >
+              <i class="ri-arrow-right-line"></i>
+            </div>
+          </div>
+          <div class="service-pagination text-center text-white"></div>
+        </div>
+      </div>
+    </div>
+    <!-- Service Section End -->
+
+    <!-- Plan Section Start -->
+    <div class="container ptb-100">
+      <div class="row align-items-center">
+        <div class="col-xl-6 col-lg-5">
+          <div class="compare-text mb-md-25">
+            <div class="section-title style-two mb-40">
+              <h2 class="text-titleTwo mb-0 title-ani">
+                Bandingkan dalam 3 Langkah Mudah
+              </h2>
+            </div>
+            <img
+              src="assets/img/about/compare-plan.png"
+              alt="Compare"
+              class="me-lg-auto mx-auto d-block bounce"
+            />
+          </div>
+        </div>
+        <div class="col-xl-5 offset-xl-1 col-lg-6 offset-lg-1 ps-xxl-4">
+          <div class="compare-plan-wrap">
+            <div
+              class="compare-plan-card style-one position-relative round-15 transition"
+              data-aos="fade-up"
+              data-aos-duration="1200"
+              data-aos-delay="200"
+            >
+              <span
+                class="compare-icon d-flex flex-column align-items-start justify-content-center"
+                ><img src="assets/img/icons/coverage.svg" alt="Icon"
+              /></span>
+              <h3 class="fs-24 lh-30">Kebutuhan Cakupan</h3>
+              <p class="mb-0">
+                Pastikan rencana mencakup kebutuhan, seperti obat resep,
+                perawatan maternitas, layanan kesehatan mental, dan perawatan
+                pencegahan.
+              </p>
+            </div>
+            <div
+              class="compare-plan-card style-two position-relative round-15 transition"
+              data-aos="fade-up"
+              data-aos-duration="1200"
+              data-aos-delay="300"
+            >
+              <span
+                class="compare-icon d-flex flex-column align-items-start justify-content-center"
+                ><img src="assets/img/icons/additional-benefits.svg" alt="Icon"
+              /></span>
+              <h3 class="fs-24 lh-30">Manfaat Tambahan</h3>
+              <p class="mb-0">
+                Beberapa rencana menawarkan manfaat ekstra, seperti program
+                kesehatan, telemedicine, serta cakupan untuk gigi dan mata.
+              </p>
+            </div>
+            <div
+              class="compare-plan-card style-three position-relative round-15 transition"
+              data-aos="fade-up"
+              data-aos-duration="1200"
+              data-aos-delay="400"
+            >
+              <span
+                class="compare-icon d-flex flex-column align-items-start justify-content-center"
+                ><img src="assets/img/icons/flexibility.svg" alt="Icon"
+              /></span>
+              <h3 class="fs-24 lh-30">Fleksibilitas</h3>
+              <p class="mb-0">
+                Tentukan seberapa penting fleksibilitas dalam memilih penyedia
+                layanan kesehatan bagi.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Plan Section End -->
+
+    <!-- Insurance Quote Section Start -->
+    <div class="container pb-100">
+      <div class="section-title style-two text-center mb-40">
+        <span
+          class="fw-medium text-titleTwo d-block"
+          data-aos="fade-up"
+          data-aos-duration="1200"
+          data-aos-delay="200"
+          >Dapatkan Penawaran Asuransi</span
+        >
+        <h2 class="text-titleTwo mb-10 title-ani">
+          Penawaran Asuransi Kesehatan Secure.in
+        </h2>
+      </div>
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <form
+            action="#"
+            class="quote-form style-two mb-md-25"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="200"
+          >
+            <div class="row">
+              <div class="col-md-6">
+                <div class="form-group mb-25">
+                  <input
+                    type="text"
+                    placeholder="Nama Depan"
+                    class="bg-gray w-100 text-para h-55 round-5"
+                  />
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group mb-25">
+                  <input
+                    type="text"
+                    placeholder="Nama Belakang"
+                    class="bg-gray w-100 text-para h-55 round-5"
+                  />
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group mb-25">
+                  <input
+                    type="email"
+                    placeholder="Email"
+                    class="bg-gray w-100 text-para h-55 round-5"
+                  />
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group mb-25">
+                  <input
+                    type="number"
+                    placeholder="Nomor Telepon"
+                    class="bg-gray w-100 text-para h-55 round-5"
+                  />
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group mb-45">
+                  <input
+                    placeholder="Tanggal Lahir"
+                    type="text"
+                    onfocus="(this.type = 'date')"
+                    id="date"
+                    class="bg-gray w-100 text-para h-55 round-5"
+                  />
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group mb-35">
+                  <h3 class="fs-24 lh-30 mb-22">
+                    Siapa yang perlu dilindungi?
+                  </h3>
+                  <ul
+                    class="radio-btn list-unstyled d-flex flex-wrap align-items-center mb-0"
+                  >
+                    <li class="checkbox style-two">
+                      <input type="radio" id="test1" name="radio-group" />
+                      <label for="test1">Hanya Anda</label>
+                    </li>
+                    <li class="checkbox style-two">
+                      <input
+                        type="radio"
+                        id="test2"
+                        name="radio-group"
+                        checked
+                      />
+                      <label for="test2">Anda & Anak-Anak Anda</label>
+                    </li>
+                    <li class="checkbox style-two">
+                      <input type="radio" id="test3" name="radio-group" />
+                      <label for="test3">Anda & Pasangan Anda</label>
+                    </li>
+                    <li class="checkbox style-two">
+                      <input type="radio" id="test4" name="radio-group" />
+                      <label for="test4">Keluarga Anda</label>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group mb-40">
+                  <h3 class="fs-24 lh-30 mb-22">
+                    Apakah Anda memiliki rencana asuransi kesehatan saat ini?
+                  </h3>
+                  <ul
+                    class="radio-btn list-unstyled d-flex align-items-center mb-0"
+                  >
+                    <li class="checkbox style-two">
+                      <input
+                        type="radio"
+                        id="test11"
+                        name="radio-group-two"
+                        checked
+                      />
+                      <label for="test11">Ya</label>
+                    </li>
+                    <li class="checkbox style-two">
+                      <input type="radio" id="test12" name="radio-group-two" />
+                      <label for="test12">Tidak</label>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn style-two round-5">
+                  Dapatkan Penawaran Sekarang
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <div
+            class="quote-img style-two"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="300"
+          >
+            <img
+              src="assets/img/about/quote-2.png"
+              alt="Quote"
+              class="mx-auto d-block"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Insurance Quote Section End -->
+
+    <!-- Team Section Start -->
+    <div class="bg-athens ptb-100">
+      <div class="container">
+        <div class="row align-items-start mb-40">
+          <div class="col-xl-8 col-md-8">
+            <div class="section-title style-two">
+              <span
+                class="fw-medium text-titleTwo d-block"
+                data-aos="fade-up"
+                data-aos-duration="1200"
+                data-aos-delay="200"
+                >Ahli Kami</span
+              >
+              <h2 class="text-titleTwo mb-0 title-ani">
+                Lebih dari 50 ahli asuransi kesehatan terpercaya siap melayani
+                Anda.
+              </h2>
+            </div>
+          </div>
+          <div
+            class="col-xl-4 col-md-4 sm-none"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="300"
+          >
+            <img
+              src="assets/img/shape-7.png"
+              alt="Shape"
+              class="d-block ms-auto"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="container-fluid style-two">
+        <div class="row">
+          <div class="col-12 pe-lg-0">
+            <div class="team-slider-one swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="team-card style-one transition">
+                    <div class="team-img round-15">
+                      <img
+                        src="assets/img/team/team-1-home.png"
+                        alt="Team Member"
+                        class="round-15"
+                      />
+                    </div>
+                    <h3>
+                      <a
+                        href="team-details.html"
+                        class="text-titleTwo hover-anim-blue"
+                        >Rani Putri</a
+                      >
+                    </h3>
+                    <span>Konsultan Asuransi</span>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="team-card style-one transition">
+                    <div class="team-img round-15">
+                      <img
+                        src="assets/img/team/team-2-home.png"
+                        alt="Team Member"
+                        class="round-15"
+                      />
+                    </div>
+                    <h3>
+                      <a
+                        href="team-details.html"
+                        class="text-titleTwo hover-anim-blue"
+                        >Putri Anastasya</a
+                      >
+                    </h3>
+                    <span>Konsultan Asuransi</span>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="team-card style-one transition">
+                    <div class="team-img round-15">
+                      <img
+                        src="assets/img/team/team-3-home.png"
+                        alt="Team Member"
+                        class="round-15"
+                      />
+                    </div>
+                    <h3>
+                      <a
+                        href="team-details.html"
+                        class="text-titleTwo hover-anim-blue"
+                        >Melly Fitry Aisyah</a
+                      >
+                    </h3>
+                    <span>Agen Asuransi</span>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="team-card style-one transition">
+                    <div class="team-img round-15">
+                      <img
+                        src="assets/img/team/team-4-home.png"
+                        alt="Team Member"
+                        class="round-15"
+                      />
+                    </div>
+                    <h3>
+                      <a
+                        href="team-details.html"
+                        class="text-titleTwo hover-anim-blue"
+                        >Aulia Nanda</a
+                      >
+                    </h3>
+                    <span>Konsultan Asuransi</span>
+                  </div>
+                </div>
+              </div>
+              <div class="team-scrollbar"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Team Section End -->
+
+    <!-- Brand Partner Start -->
+    <div class="bg-tealBlue ptb-100">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-3 col-md-4">
+            <h3
+              class="section-subtitle text-white text-md-start text-center fs-24 lh-30 mb-0 fw-normal mb-sm-25"
+            >
+              <span class="fs-24 d-md-block">Dipercaya oleh</span> Perusahaan
+              Global
+            </h3>
+          </div>
+          <div class="col-lg-9 col-md-8">
+            <div class="brand-slider swiper">
+              <div class="swiper-wrapper align-items-center">
+                <div class="swiper-slide">
+                  <div class="brand-logo">
+                    <img
+                      src="assets/img/brand/brand-1.png"
+                      alt="Brand Logo"
+                      class="d-block mx-auto"
+                    />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brand-logo">
+                    <img
+                      src="assets/img/brand/brand-2.png"
+                      alt="Brand Logo"
+                      class="d-block mx-auto"
+                    />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brand-logo">
+                    <img
+                      src="assets/img/brand/brand-3.png"
+                      alt="Brand Logo"
+                      class="d-block mx-auto"
+                    />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brand-logo">
+                    <img
+                      src="assets/img/brand/brand-4.png"
+                      alt="Brand Logo"
+                      class="d-block mx-auto"
+                    />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brand-logo">
+                    <img
+                      src="assets/img/brand/brand-5.png"
+                      alt="Brand Logo"
+                      class="d-block mx-auto"
+                    />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brand-logo">
+                    <img
+                      src="assets/img/brand/brand-1.png"
+                      alt="Brand Logo"
+                      class="d-block mx-auto"
+                    />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brand-logo">
+                    <img
+                      src="assets/img/brand/brand-2.png"
+                      alt="Brand Logo"
+                      class="d-block mx-auto"
+                    />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brand-logo">
+                    <img
+                      src="assets/img/brand/brand-3.png"
+                      alt="Brand Logo"
+                      class="d-block mx-auto"
+                    />
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="brand-logo">
+                    <img
+                      src="assets/img/brand/brand-4.png"
+                      alt="Brand Logo"
+                      class="d-block mx-auto"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Brand Partner End -->
+
+    <!-- Testimonial Section Start -->
+    <div
+      class="testimonial-wrap style-two position-relative z-1 overflow-hidden"
+    >
+      <img
+        src="assets/img/testimonial-shape.png"
+        alt="Shape"
+        class="testimonial-shape position-absolute z-n1"
+      />
+      <div class="container-fluid style-one">
+        <div class="row">
+          <div class="col-xl-6 col-lg-5 ps-lg-0">
+            <div class="testimonial-bg bg-f"></div>
+          </div>
+          <div class="col-xl-6 col-lg-7"></div>
+        </div>
+      </div>
+    </div>
+    <!-- Testimonial Section End -->
+
+    <!-- Blog Section Start
+    <div class="container pt-95 pb-75 position-relative z-1">
+        <div class="row">
+            <div class="col-lg-8 offset-lg-2 px-xl-5">
+                <div class="section-title style-two text-center mb-40">
+                    <span class="fw-medium text-titleTwo d-block" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="200">Our News</span>
+                    <h2 class="text-titleTwo mb-10 title-ani">Latest health insurance news & blogs</h2>
+                </div>
+            </div>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-xl-4 col-lg-6">
+                <div class="blog-card style-three bg-athens round-15 mb-25 transition" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="200">
+                    <ul class="blog-metainfo style-three list-unstyled mb-6">
+                        <li><i class="ri-user-line"></i> <a href="posts-by-author.html">Seguro</a></li>
+                        <li><i class="ri-calendar-line"></i><a href="posts-by-date.html">October 22, 2024</a></li>
+                    </ul>
+                    <h3><a href="blog-details-left-sidebar.html" class="hover-anim-blue">The role of health insurance in mental health</a></h3>
+                    <div class="text-end">
+                        <a href="blog-details-left-sidebar.html" class="link style-six fs-xxl-18 d-inline-block ms-auto">Explore More</a>
+                    </div>
+                </div>
+                <div class="blog-card style-three bg-athens round-15 mb-25 transition" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="300">
+                    <ul class="blog-metainfo style-three list-unstyled mb-1">
+                        <li><i class="ri-user-line"></i> <a href="posts-by-author.html">Seguro</a></li>
+                        <li><i class="ri-calendar-line"></i><a href="posts-by-date.html">October 20, 2024</a></li>
+                    </ul>
+                    <h3><a href="blog-details-left-sidebar.html">Making informed choices with your health insurance</a></h3>
+                    <div class="text-end">
+                        <a href="blog-details-left-sidebar.html" class="link style-six fs-xxl-18 d-inline-block ms-auto">Explore More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-4 col-lg-6">
+                <div class="blog-card style-four bg-tealBlue round-15 mb-25 transition" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="blog-img round-15">
+                        <img src="assets/img/blog/blog-3.jpg" alt="Blog Image" class="round-15">
+                    </div>
+                    <div class="blog-info">
+                        <ul class="blog-metainfo style-four list-unstyled mb-6">
+                            <li><i class="ri-user-line"></i> <a href="posts-by-author.html">Seguro</a></li>
+                            <li><i class="ri-calendar-line"></i><a href="posts-by-date.html">October 20, 2024</a></li>
+                        </ul>
+                        <h3><a href="blog-details-left-sidebar.html" class="text-white hover-anim-white">Tips for choosing the best health insurance plan</a></h3>
+                        <div class="text-end">
+                            <a href="blog-details-left-sidebar.html" class="link fs-xxl-18">Explore More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-4 col-lg-6">
+                <div class="blog-card style-three bg-athens round-15 mb-25 transition" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="200">
+                    <ul class="blog-metainfo style-three list-unstyled mb-1">
+                        <li><i class="ri-user-line"></i> <a href="posts-by-author.html">Seguro</a></li>
+                        <li><i class="ri-calendar-line"></i><a href="posts-by-date.html">October 22, 2024</a></li>
+                    </ul>
+                    <h3><a href="blog-details-left-sidebar.html" class="hover-anim-blue">The role of health insurance in mental health</a></h3>
+                    <div class="text-end">
+                        <a href="blog-details-left-sidebar.html" class="link style-six fs-xxl-18 d-inline-block ms-auto">Explore More</a>
+                    </div>
+                </div>
+                <div class="blog-card style-three bg-athens round-15 mb-25 transition" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="300">
+                    <ul class="blog-metainfo style-three list-unstyled mb-1">
+                        <li><i class="ri-user-line"></i> <a href="posts-by-author.html">Seguro</a></li>
+                        <li><i class="ri-calendar-line"></i><a href="posts-by-date.html">October 20, 2024</a></li>
+                    </ul>
+                    <h3><a href="blog-details-left-sidebar.html" class="hover-anim-blue">Making informed choices with your health insurance</a></h3>
+                    <div class="text-end">
+                        <a href="blog-details-left-sidebar.html" class="link style-six fs-xxl-18 d-inline-block ms-auto">Explore More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    Blog Section End -->
+
+    <!-- Subscribe Section Start -->
+    <div
+      class="subscribe-wrap style-two position-relative z-1 bg-blue pt-95 pb-100"
+    >
+      <img
+        src="assets/img/subscribe-shape-1.png"
+        alt="Shape"
+        class="subscribe-shape-one position-absolute z-n1 h-100 bottom-0 start-0"
+      />
+      <img
+        src="assets/img/subscribe-shape-2.png"
+        alt="Shape"
+        class="subscribe-shape-two position-absolute z-n1"
+      />
+      <div class="container">
+        <div class="section-title style-two text-center mb-18">
+          <h2 class="text-white mb-35 title-ani">Berlangganan Newsletter</h2>
+          <p
+            class="text-white fs-20 fw-semibold mb-25"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="200"
+          >
+            Dapatkan berita terbaru dengan berlangganan newsletter harian kami.
+          </p>
+        </div>
+        <div class="row align-items-center">
+          <div
+            class="col-xl-6 offset-xl-3 col-lg-8 offset-lg-2 col-md-10 offset-md-1 ps-xxl-2"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="300"
+          >
+            <form action="#" class="subscribe-form style-two position-relative">
+              <input
+                type="email"
+                placeholder="Masukkan alamat email"
+                class="bg-white border-0 round-5 text-para h-55"
+              />
+              <button
+                type="submit"
+                class="border-0 position-absolute text-white fs-xxl-18 round-5"
+              >
+                Berlangganan Sekarang
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Subscribe Section End -->
+
+    <!-- Footer Start -->
+    <footer class="footer-wrap style-one bg-gray">
+      <div class="container pt-100 pb-70">
+          <div class="row">
+              <div class="col-xl-5 col-lg-5 col-md-6 pe-xxl-4">
+                  <div class="footer-widget mb-30">
+                      <a href="index.html" class="logo d-block mb-25">
+                              <img src="assets/img/Logo_Biru.png" alt="Logo" class="logo-light">
+                              <img src="assets/img/Logo_Putih.png" alt="Logo" class="logo-dark">
+                          </a>
+                      <p class="comp-info mb-32">Asuransi kesehatan adalah produk keuangan yang melindungi individu dalam hal kecelakaan, pencurian, atau kehilangan lainnya yang melibatkan kendaraan bermotor, dan cakupan bisnis dilakukan untuk memberikan perlindungan.</p>
+                      <ul class="social-profile style-two list-unstyled mb-0">
+                          <li><a href="https://www.facebook.com" class="d-flex flex-column align-items-center justify-content-center rounded-circle"><i class="ri-facebook-fill"></i></a></li>
+                          <li><a href="https://www.linkedin.com" class="d-flex flex-column align-items-center justify-content-center rounded-circle"><i class="ri-linkedin-fill"></i></a></li>
+                          <li><a href="https://www.instagram.com" class="d-flex flex-column align-items-center justify-content-center rounded-circle"><i class="ri-instagram-fill"></i></a></li>
+                          <li><a href="https://x.com/" class="d-flex flex-column align-items-center justify-content-center rounded-circle"><i class="ri-twitter-x-line"></i></a></li>
+                      </ul>
+                  </div>
+              </div>
+              <div class="col-xl-2 offset-xl-1 col-md-3 ps-xxl-13">
+                  <div class="footer-widget mb-30">
+                      <h3 class="footer-widget-title fs-24 text-titleTwo mb-36">Asuransi</h3>
+                      <ul class="footer-menu style-two list-unstyled">
+                          <li><a href="service-details.html">Asuransi Mobil</a></li>
+                        <li><a href="service-details.html">Asuransi Kesehatan</a></li>
+                        <li><a href="service-details.html">Asuransi Rumah</a></li>
+                        <li><a href="service-details.html">Asuransi Perjalanan</a></li>
+                        <li><a href="service-details.html">Asuransi Jiwa</a></li>
+                      </ul>
+                  </div>
+              </div>
+              <div class="col-xl-3 offset-xl-1 col-md-3 ps-xxl-13">
+                  <div class="footer-widget mb-30">
+                      <h3 class="footer-widget-title fs-24 text-titleTwo mb-36">Hubungi Kami</h3>
+                      <ul class="contact-info style-two list-unstyled">
+                          <li>
+                              <span class="fw-medium d-block text-blue">Telepon :</span>
+                              <a href="tel:12152231527">(021) 223-1527</a>
+                          </li>
+                          <li>
+                              <span class="fw-medium d-block text-blue">Email :</span>
+                              <a href="/cdn-cgi/l/email-protection#cebdbbbebea1bcba8ebdaba9bbbca1e0ada1a3"><span class="__cf_email__" data-cfemail="7d0e080d0d120f093d0e181a080f12531e1210">[email&#160;protected]</span></a>
+                          </li>
+                          <li>
+                              <span class="fw-medium d-block text-blue">Alamat :</span>
+                              <p class="mb-0">Bsd Citi, Tangerang Selatan, Banten</p>
+                          </li>
+                      </ul>
+                  </div>
+              </div>
+          </div>
+      </div>
+      <div class="footer-bottom">
+          <div class="container">
+              <div class="row">
+                  <div class="col-md-6">
+                      <p class="copyright-text mb-0 text-md-start text-center"><i class="ri-copyright-line"></i><span class="text-blue">securein</span> Is Proudly Owned By <a href="https://dcliq.id/" target="_blank" class="link style-two">Dcliq Digital Marketing Agency</a></p>
+                  </div>
+                  <div class="col-md-6">
+                      <ul class="footer-bottom-menu style-two list-unstyled text-md-end text-center mb-0">
+                          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                          <li><a href="terms-conditions.html">Terms Of Use</a></li>
+                      </ul>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </footer>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <div id="progress-wrap" class="progress-wrap style-two">
+      <svg
+        class="progress-circle svg-content"
+        width="100%"
+        height="100%"
+        viewBox="-1 -1 102 102"
+      >
+        <path
+          id="progress-path"
+          d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+        />
+      </svg>
+    </div>
+    
+    <!-- Link of JS files -->
+    <script
+      data-cfasync="false"
+      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/megamenu.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/fslightbox.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/scrollTrigger.min.js"></script>
+    <script src="assets/js/SplitText.min.js"></script>
+    <script src="assets/js/customEase.js"></script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

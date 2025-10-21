@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="zxx">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Link of CSS files -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="assets/css/aos.css" />
+    <link rel="stylesheet" href="assets/css/remixicon.css" />
+    <link rel="stylesheet" href="assets/css/header.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/dark-theme.css" />
+
+    <title>SECURE.in - Secure Your Life</title>
+    <link rel="icon" type="image/png" href="assets/img/favicon-health.png" />
+  </head>
+
+  <body>
+    <!--  Preloader Start -->
+    <div class="preloader-area style-two" id="preloader">
+      <div class="spinner"></div>
+    </div>
+    <!--  Preloader End -->
+
+    <!-- Theme Switcher Start -->
+    <div class="switch-theme-mode">
+      <label id="switch" class="switch">
+        <input type="checkbox" onchange="toggleTheme()" id="slider" />
+        <span class="slider round"></span>
+      </label>
+    </div>
+    <!-- Theme Switcher End -->
+
+    <!-- Custom Cursor -->
+    <div class="cursor style-two"></div>
+    <div class="cursor-inner style-two"></div>
+
+    <!-- Navbar Area Start -->
+    <div class="navbar-area style-two bg-white position-relative" id="navbar">
+      <div class="navbar-top bg-revolver">
+        <div class="container-fluid">
+          <div class="row align-items-center">
+            <div class="col-lg-5 text-lg-start text-center mb-md-15">
+              <ul class="contact-info list-unstyled mb-0">
+                <li class="d-inline-block text-para">
+                  <i class="ri-phone-fill"></i
+                  ><a href="tel:12152231527">+1 (215) 223-1527</a> to get a
+                  quote
+                </li>
+              </ul>
+            </div>
+            <div class="col-lg-7">
+              <div
+                class="d-flex flex-wrap align-items-center justify-content-lg-end justify-content-center"
+              >
+                <ul
+                  class="contact-info list-unstyled text-md-start text-center mb-0"
+                >
+                  <li class="d-inline-block text-para">
+                    <i class="ri-time-line"></i>Opening Hour : 10:00am - 8:00 pm
+                  </li>
+                </ul>
+                <div class="select_lang position-relative">
+                  <i class="ri-global-line"></i>
+                  <select class="border-0 text-para">
+                    <option value="1">En</option>
+                    <option value="2">Ar</option>
+                    <option value="3">Fr</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="navbar-wrapper">
+        <div
+          class="container-fluid d-flex justify-content-between align-items-center"
+        >
+          <a href="index.html" class="logo d-lg-block d-lg-none">
+            <img
+              src="assets/img/logo-health-insurance-2.png"
+              alt="Logo"
+              class="logo-light"
+            />
+            <img
+              src="assets/img/logo-health-insurance-white.png"
+              alt="Logo"
+              class="logo-dark"
+            />
+          </a>
+          <div class="menu-area">
+            <div class="overlay"></div>
+            <nav class="menu">
+              <div class="menu-mobile-header">
+                <button
+                  type="button"
+                  class="menu-mobile-arrow bg-transparent border-0"
+                >
+                  <i class="ri-arrow-left-s-line"></i>
+                </button>
+                <div class="menu-mobile-title"></div>
+                <button
+                  type="button"
+                  class="menu-mobile-close bg-transparent border-0"
+                >
+                  <i class="ri-close-line"></i>
+                </button>
+              </div>
+              <ul class="menu-section p-0 mb-0">
+                <li class="menu-item-has-children">
+                  <a href="javascript:void(0)"
+                    >Home<i class="ri-arrow-down-s-line"></i
+                  ></a>
+                  <ul class="menu-subs menu-mega menu-column-5">
+                    <li class="list-item text-center">
+                      <a href="index.html">
+                        <img
+                          src="assets/img/home-demo/home-1.jpg"
+                          class="responsive"
+                          alt="Home One"
+                        />
+                        <span class="title">Auto Insurance</span>
+                      </a>
+                    </li>
+                    <li class="list-item text-center">
+                      <a href="index-2.html">
+                        <img
+                          src="assets/img/home-demo/home-2.jpg"
+                          class="responsive"
+                          alt="Home One"
+                        />
+                        <span class="title">Health Insurance</span>
+                      </a>
+                    </li>
+                    <li class="list-item text-center">
+                      <a href="index-3.html">
+                        <img
+                          src="assets/img/home-demo/home-3.jpg"
+                          class="responsive"
+                          alt="Home One"
+                        />
+                        <span class="title">Home Insurance</span>
+                      </a>
+                    </li>
+                    <li class="list-item text-center">
+                      <a href="index-4.html">
+                        <img
+                          src="assets/img/home-demo/home-4.jpg"
+                          class="responsive"
+                          alt="Home One"
+                        />
+                        <span class="title">Travel Insurance</span>
+                      </a>
+                    </li>
+                    <li class="list-item text-center">
+                      <a href="index-5.html">
+                        <img
+                          src="assets/img/home-demo/home-5.jpg"
+                          class="responsive"
+                          alt="Home One"
+                        />
+                        <span class="title">Life Insurance</span>
+                      </a>
+                    </li>
+                  </ul>
+                </li>
+                <li class="menu-item-has-children">
+                  <a href="javascript:void(0)" class="active"
+                    >Pages<i class="ri-arrow-down-s-line"></i
+                  ></a>
+                  <ul class="menu-subs menu-column-1">
+                    <li><a href="about-us.html">About Us</a></li>
+                    <li class="menu-item-has-children">
+                      <a href="javascript:void(0)" class="active"
+                        >Services<i class="ri-arrow-right-s-line"></i
+                      ></a>
+                      <ul class="menu-subs menu-column-1">
+                        <li>
+                          <a href="services.html" class="active">Services</a>
+                        </li>
+                        <li>
+                          <a href="service-details.html">Service Details</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="menu-item-has-children">
+                      <a href="javascript:void(0)"
+                        >Team<i class="ri-arrow-right-s-line"></i
+                      ></a>
+                      <ul class="menu-subs menu-column-1">
+                        <li><a href="team.html">Team</a></li>
+                        <li><a href="team-details.html">Team Details</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="pricing-plan.html">Pricing Plan</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li>
+                      <a href="terms-conditions.html">Terms & Conditions</a>
+                    </li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="error-404.html">Error 404</a></li>
+                  </ul>
+                </li>
+                <li class="menu-item-has-children">
+                  <a href="javascript:void(0)"
+                    >Insurance<i class="ri-arrow-down-s-line"></i
+                  ></a>
+                  <ul class="menu-subs menu-column-1">
+                    <li><a href="make-a-claim.html">Make A Claim</a></li>
+                    <li>
+                      <a href="insurance-details.html">Insurance Details</a>
+                    </li>
+                  </ul>
+                </li>
+                <li class="menu-item-has-children">
+                  <a href="javascript:void(0)"
+                    >Blog<i class="ri-arrow-down-s-line"></i
+                  ></a>
+                  <ul class="menu-subs menu-column-1">
+                    <li class="menu-item-has-children">
+                      <a href="javascript:void(0)"
+                        >Blog Layout<i class="ri-arrow-right-s-line"></i
+                      ></a>
+                      <ul class="menu-subs menu-column-1">
+                        <li>
+                          <a href="blog-left-sidebar.html">Blog Left Sidebar</a>
+                        </li>
+                        <li>
+                          <a href="blog-right-sidebar.html"
+                            >Blog Right Sidebar</a
+                          >
+                        </li>
+                        <li><a href="blog-grid.html">Blog Grid</a></li>
+                      </ul>
+                    </li>
+                    <li class="menu-item-has-children">
+                      <a href="javascript:void(0)"
+                        >Blog Details Layout<i class="ri-arrow-right-s-line"></i
+                      ></a>
+                      <ul class="menu-subs menu-column-1">
+                        <li>
+                          <a href="blog-details-left-sidebar.html"
+                            >Blog Details Left Sidebar</a
+                          >
+                        </li>
+                        <li>
+                          <a href="blog-details-right-sidebar.html"
+                            >Blog Details Right Sidebar</a
+                          >
+                        </li>
+                        <li>
+                          <a href="blog-details-no-sidebar.html"
+                            >Blog Details No Sidebar</a
+                          >
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </li>
+                <li><a href="contact-us.html">Contact Us</a></li>
+              </ul>
+            </nav>
+          </div>
+          <a href="index.html" class="navbar-brand d-lg-block mx-auto md-none">
+            <img
+              src="assets/img/logo-health-insurance.png"
+              alt="Logo"
+              class="logo-light"
+            />
+            <img
+              src="assets/img/logo-health-white-2.png"
+              alt="Logo"
+              class="logo-dark"
+            />
+          </a>
+          <div
+            class="other-options d-flex flex-wrap align-items-center justify-content-end"
+          >
+            <div class="option-item md-none">
+              <ul class="social-profile style-one list-unstyled mb-0">
+                <li>
+                  <a
+                    href="https://www.facebook.com/"
+                    target="_blank"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-facebook-fill"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.linkedin.com/"
+                    target="_blank"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-linkedin-fill"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.instagram.com/"
+                    target="_blank"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-instagram-fill"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="https://x.com/?lang=en"
+                    target="_blank"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-twitter-x-line"></i
+                  ></a>
+                </li>
+              </ul>
+            </div>
+            <div class="option-item">
+              <a href="insurance-details.html" class="btn style-two md-none"
+                >Get A Quote
+              </a>
+              <button
+                type="button"
+                class="search-btn p-0 bg-transparent border-0 d-lg-none"
+                data-bs-toggle="modal"
+                data-bs-target="#searchModal"
+              >
+                <i class="ri-search-2-line"></i>
+              </button>
+            </div>
+            <div class="option-item d-lg-none">
+              <button type="button" class="menu-mobile-trigger">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </button>
+            </div>
+            <div class="option-item">
+              <button
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#sidebar-area"
+                aria-controls="sidebar-area"
+                class="sidebar-btn bg-transparent d-inline-flex flex-column justify-content-center align-items-center border-0 transition"
+              >
+                <img
+                  src="assets/img/icons/sidebar-menu.svg"
+                  alt="Sidebar Icon"
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Navbar Area End-->
+
+    <!-- Sidebar Start-->
+    <div
+      class="sidebar-wrap offcanvas offcanvas-end border-0"
+      data-bs-backdrop="static"
+      tabindex="-1"
+      id="sidebar-area"
+    >
+      <div class="offcanvas-header">
+        <button
+          type="button"
+          class="close-btn bg-title d-flex flex-column align-items-center justify-content-center rounded-circle p-0 border-0"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        >
+          <i class="ri-close-line"></i>
+        </button>
+      </div>
+      <div class="offcanvas-body position-relative z-1">
+        <img
+          src="assets/img/shape-4.png"
+          alt="Shape"
+          class="sidebar-shape position-absolute bottom-0 end-0 z-n1"
+        />
+        <a href="index-5.html" class="logo d-block mb-10">
+          <img
+            src="assets/img/logo-health-insurance-2.png"
+            alt="Logo"
+            class="logo-light"
+          />
+          <img
+            src="assets/img/logo-health-white-2.png"
+            alt="Logo"
+            class="logo-dark"
+          />
+        </a>
+        <p>
+          Insurance is a financial arrangement that provides protection and
+          peace of mind by transferring risk from individuals or businesses to
+          insurance companies.
+        </p>
+        <div class="ceo-info-wrap d-flex flex-wrap align-items-center mb-50">
+          <div class="ceo-img rounded-circle">
+            <img src="assets/img/ceo.png" alt="ceo" class="rounded-circle" />
+          </div>
+          <div class="ceo-info">
+            <h6 class="fs-16 text-title mb-0 lh-1">Robert Renteria</h6>
+            <span class="fs-14 text-para">Founder & CEO</span>
+          </div>
+        </div>
+        <h4 class="fs-20 mb-20">Get In Touch</h4>
+        <div class="contact-info-wrap mb-45">
+          <div class="contact-item">
+            <span class="d-block fw-medium text-red lh-1">Call us: </span>
+            <a href="12152231527">+1 (215) 223-1527</a>
+          </div>
+          <div class="contact-item">
+            <span class="d-block fw-medium text-red lh-1">Email: </span>
+            <a
+              href="/cdn-cgi/l/email-protection#097a7c7979667b7d497a6c6e7c7b66276a6664"
+              ><span
+                class="__cf_email__"
+                data-cfemail="097a7c7979667b7d497a6c6e7c7b66276a6664"
+                >[email&#160;protected]</span
+              ></a
+            >
+          </div>
+          <div class="contact-item">
+            <span class="d-block fw-medium text-red lh-1">Address: </span>
+            <p class="mb-0">23 Wexham Road Yain15 8YE, USA</p>
+          </div>
+          <div class="contact-item">
+            <span class="d-block fw-medium text-red lh-1"
+              >Opening Hour: <span class="text-para">10:00am - 8:00 pm</span>
+            </span>
+          </div>
+        </div>
+        <h4 class="fs-20 mb-25">Follow Us:</h4>
+        <ul class="social-profile style-two list-unstyled mb-0">
+          <li>
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+              ><i class="ri-facebook-fill"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+              ><i class="ri-linkedin-fill"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+              ><i class="ri-instagram-fill"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="https://x.com/?lang=en"
+              target="_blank"
+              class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+              ><i class="ri-twitter-x-line"></i
+            ></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <!-- Sidebar End-->
+
+    <!-- Start Search Modal -->
+    <div
+      class="modal fade searchModal"
+      id="searchModal"
+      data-bs-backdrop="static"
+      data-bs-keyboard="false"
+      tabindex="-1"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <form>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Search here...."
+            />
+            <button type="submit"><i class="ri-search-2-line"></i></button>
+          </form>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          >
+            <i class="ri-close-large-line"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- End Search Modal -->
+
+    <!-- Breadcrumb Section Start -->
+    <div class="breadcrumb-wrap position-relative">
+      <img
+        src="assets/img/breadcrumb/br-overlay.png"
+        alt="Shape"
+        class="br-overlay position-absolute"
+      />
+      <div class="br-bg bg-8 bg-f"></div>
+      <div class="container-fluid style-three">
+        <div class="row">
+          <div class="col-xl-7 col-lg-6 col-md-8">
+            <h2 class="br-title fw-bold text-title position-relative z-1">
+              Services
+            </h2>
+            <ul class="br-menu list-unstyled mb-0 position-relative z-1">
+              <li><a href="index.html">Home</a></li>
+              <li>Service</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Breadcrumb Section End -->
+
+    <!-- Serice Details Start -->
+    <div class="container ptb-100">
+      <div class="row justify-content-center">
+        <div class="col-xl-4 col-md-6">
+          <div class="service-card style-five bg-albastor transition mb-25">
+            <div class="service-img position-relative">
+              <img
+                src="assets/img/services/service-10.jpg"
+                alt="Service"
+                class="transition"
+              />
+              <div
+                class="service-icon d-flex flex-column justify-content-center align-items-center bg-white"
+              >
+                <img src="assets/img/icons/home-insurance.svg" alt="Icon" />
+              </div>
+            </div>
+            <div class="service-info">
+              <h3><a href="service-details.html">Home Insurance</a></h3>
+              <p class="mb-0">
+                Home insurance is a vital financial protection tool for
+                homeowners and individuals who own residential properties.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-4 col-md-6">
+          <div class="service-card style-five bg-albastor transition mb-25">
+            <div class="service-img position-relative">
+              <img
+                src="assets/img/services/service-11.jpg"
+                alt="Service"
+                class="transition"
+              />
+              <div
+                class="service-icon d-flex flex-column justify-content-center align-items-center bg-white"
+              >
+                <img src="assets/img/icons/life-insurance.svg" alt="Icon" />
+              </div>
+            </div>
+            <div class="service-info">
+              <h3><a href="service-details.html">Life Insurance</a></h3>
+              <p class="mb-0">
+                Life insurance is a financial tool that provides a measure of
+                security and peace of mind for individuals and their families.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-4 col-md-6">
+          <div class="service-card style-five bg-albastor transition mb-25">
+            <div class="service-img position-relative">
+              <img
+                src="assets/img/services/service-12.jpg"
+                alt="Service"
+                class="transition"
+              />
+              <div
+                class="service-icon d-flex flex-column justify-content-center align-items-center bg-white"
+              >
+                <img src="assets/img/icons/health-insurance.svg" alt="Icon" />
+              </div>
+            </div>
+            <div class="service-info">
+              <h3><a href="service-details.html">Health Insurance</a></h3>
+              <p class="mb-0">
+                Health insurance is a critical financial tool that provides
+                individuals and families with a safety net in the event of
+                medical expenses.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-4 col-md-6">
+          <div class="service-card style-five bg-albastor transition mb-25">
+            <div class="service-img position-relative">
+              <img
+                src="assets/img/services/service-13.jpg"
+                alt="Service"
+                class="transition"
+              />
+              <div
+                class="service-icon d-flex flex-column justify-content-center align-items-center bg-white"
+              >
+                <img src="assets/img/icons/auto-insurance.svg" alt="Icon" />
+              </div>
+            </div>
+            <div class="service-info">
+              <h3><a href="service-details.html">Auto Insurance</a></h3>
+              <p class="mb-0">
+                Auto insurance is a financial product that individuals in the
+                event of an accident, theft, or other loss involving an
+                automobile.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-4 col-md-6">
+          <div class="service-card style-five bg-albastor transition mb-25">
+            <div class="service-img position-relative">
+              <img
+                src="assets/img/services/service-10.jpg"
+                alt="Service"
+                class="transition"
+              />
+              <div
+                class="service-icon d-flex flex-column justify-content-center align-items-center bg-white"
+              >
+                <img src="assets/img/icons/home-insurance.svg" alt="Icon" />
+              </div>
+            </div>
+            <div class="service-info">
+              <h3><a href="service-details.html">Home Insurance</a></h3>
+              <p class="mb-0">
+                Home insurance is a vital financial protection tool for
+                homeowners and individuals who own residential properties.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-4 col-md-6">
+          <div class="service-card style-five bg-albastor transition mb-25">
+            <div class="service-img position-relative">
+              <img
+                src="assets/img/services/service-19.jpg"
+                alt="Service"
+                class="transition"
+              />
+              <div
+                class="service-icon d-flex flex-column justify-content-center align-items-center bg-white"
+              >
+                <img src="assets/img/icons/life-insurance.svg" alt="Icon" />
+              </div>
+            </div>
+            <div class="service-info">
+              <h3><a href="service-details.html">Medical Insurance</a></h3>
+              <p class="mb-0">
+                Medical insurance is a financial tool that provides a measure of
+                security and peace of mind for individuals and their families.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <ul
+        class="page-nav list-unstyled d-flex align-items-center justify-content-center mt-25"
+      >
+        <li>
+          <a
+            href="services.html"
+            class="d-flex flex-column align-items-center justify-content-center rounded-circle font-medium text-para"
+            ><i class="ri-arrow-left-line"></i
+          ></a>
+        </li>
+        <li>
+          <a
+            href="services.html"
+            class="d-flex flex-column align-items-center justify-content-center rounded-circle font-medium"
+            >1</a
+          >
+        </li>
+        <li>
+          <a
+            href="services.html"
+            class="active d-flex flex-column align-items-center justify-content-center rounded-circle font-medium text-para"
+            >2</a
+          >
+        </li>
+        <li>
+          <a
+            href="services.html"
+            class="d-flex flex-column align-items-center justify-content-center rounded-circle font-medium text-para"
+            >3</a
+          >
+        </li>
+        <li>
+          <a
+            href="services.html"
+            class="d-flex flex-column align-items-center justify-content-center rounded-circle font-medium text-para"
+            ><i class="ri-arrow-right-line"></i
+          ></a>
+        </li>
+      </ul>
+    </div>
+    <!-- Service Details End -->
+
+    <!-- Social Profile Start -->
+    <ul
+      class="social-link style-one list-unstyled d-flex flex-wrap align-items-center mb-0"
+    >
+      <li>
+        <a
+          href="https://www.facebook.com/"
+          target="_blank"
+          class="d-block text-white w-100"
+          ><i class="ri-facebook-fill"></i>Facebook</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://x.com/?lang=en"
+          target="_blank"
+          class="d-block text-white w-100"
+          ><i class="ri-twitter-x-line"></i>Twitter</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://www.instagram.com/"
+          target="_blank"
+          class="d-block text-white w-100"
+          ><i class="ri-instagram-fill"></i>Instagram</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://www.linkedin.com/"
+          target="_blank"
+          class="d-block text-white w-100"
+          ><i class="ri-linkedin-fill"></i>Linkedin</a
+        >
+      </li>
+    </ul>
+    <!-- Social Profile End -->
+
+    <!-- Footer Start -->
+    <footer class="footer-wrap style-one bg-gray">
+      <div class="container pt-100 pb-70">
+        <div class="row">
+          <div class="col-xl-5 col-lg-5 col-md-6 pe-xxl-4">
+            <div class="footer-widget mb-30">
+              <a href="index.html" class="logo d-block mb-25">
+                <img
+                  src="assets/img/logo-health-insurance-2.png"
+                  alt="Logo"
+                  class="logo-light"
+                />
+                <img
+                  src="assets/img/logo-health-insurance-white.png"
+                  alt="Logo"
+                  class="logo-dark"
+                />
+              </a>
+              <p class="comp-info mb-32">
+                Health insurance is a financial product that individuals in the
+                event of an accident, theft, or other loss involving an
+                automobile, and business coverage is done to provide protection.
+              </p>
+              <ul class="social-profile style-two list-unstyled mb-0">
+                <li>
+                  <a
+                    href="https://www.facebook.com"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-facebook-fill"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.linkedin.com"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-linkedin-fill"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.instagram.com"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-instagram-fill"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="https://x.com/"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-twitter-x-line"></i
+                  ></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-2 offset-xl-1 col-md-3 ps-xxl-13">
+            <div class="footer-widget mb-30">
+              <h3 class="footer-widget-title fs-24 text-titleTwo mb-36">
+                Insurance
+              </h3>
+              <ul class="footer-menu style-two list-unstyled">
+                <li><a href="service-details.html">Auto Insurance</a></li>
+                <li><a href="service-details.html">Health Insurance</a></li>
+                <li><a href="service-details.html">Home Insurance</a></li>
+                <li><a href="service-details.html">Travel Insurance</a></li>
+                <li><a href="service-details.html">Life Insurance</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-3 offset-xl-1 col-md-3 ps-xxl-13">
+            <div class="footer-widget mb-30">
+              <h3 class="footer-widget-title fs-24 text-titleTwo mb-36">
+                Get In Touch
+              </h3>
+              <ul class="contact-info style-two list-unstyled">
+                <li>
+                  <span class="fw-medium d-block text-blue">Call us:</span>
+                  <a href="tel:12152231527">+1 (215) 223-1527</a>
+                </li>
+                <li>
+                  <span class="fw-medium d-block text-blue">Email:</span>
+                  <a
+                    href="/cdn-cgi/l/email-protection#e2919792928d9096a291878597908dcc818d8f"
+                    ><span
+                      class="__cf_email__"
+                      data-cfemail="70030500001f02043003151705021f5e131f1d"
+                      >[email&#160;protected]</span
+                    ></a
+                  >
+                </li>
+                <li>
+                  <span class="fw-medium d-block text-blue">Address:</span>
+                  <p class="mb-0">23 Wexham Road, Florida, USA</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6">
+              <p class="copyright-text mb-0 text-md-start text-center">
+                <i class="ri-copyright-line"></i
+                ><span class="text-blue">Seguro</span> Is Proudly Owned By
+                <a
+                  href="https://hibotheme.com/"
+                  target="_blank"
+                  class="link style-two"
+                  >HiboTheme</a
+                >
+              </p>
+            </div>
+            <div class="col-md-6">
+              <ul
+                class="footer-bottom-menu style-two list-unstyled text-md-end text-center mb-0"
+              >
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="terms-conditions.html">Terms Of Use</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <div id="progress-wrap" class="progress-wrap style-two">
+      <svg
+        class="progress-circle svg-content"
+        width="100%"
+        height="100%"
+        viewBox="-1 -1 102 102"
+      >
+        <path
+          id="progress-path"
+          d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+        />
+      </svg>
+    </div>
+
+    <!-- Link of JS files -->
+    <script
+      data-cfasync="false"
+      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/megamenu.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/fslightbox.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/scrollTrigger.min.js"></script>
+    <script src="assets/js/SplitText.min.js"></script>
+    <script src="assets/js/customEase.js"></script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

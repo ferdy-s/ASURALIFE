@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="zxx">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Link of CSS files -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="assets/css/aos.css" />
+    <link rel="stylesheet" href="assets/css/remixicon.css" />
+    <link rel="stylesheet" href="assets/css/header.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/footer.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/dark-theme.css" />
+
+    <title>SECURE.in - Secure Your Life</title>
+    <link rel="icon" type="image/png" href="assets/img/favicon-health.png" />
+  </head>
+  <body>
+    <!--  Preloader Start -->
+    <div class="preloader-area style-two" id="preloader">
+      <div class="spinner"></div>
+    </div>
+    <!--  Preloader End -->
+
+    <!-- Theme Switcher Start -->
+    <div class="switch-theme-mode">
+      <label id="switch" class="switch">
+        <input type="checkbox" onchange="toggleTheme()" id="slider" />
+        <span class="slider round"></span>
+      </label>
+    </div>
+    <!-- Theme Switcher End -->
+
+    <!-- Custom Cursor -->
+    <div class="cursor style-two"></div>
+    <div class="cursor-inner style-two"></div>
+
+    <!-- Navbar Area Start -->
+    <div class="navbar-area style-two bg-white position-relative" id="navbar">
+      
+        <div class="navbar-top bg-revolver">
+          <div class="container-fluid">
+            <div class="row align-items-center">
+              <div class="col-lg-5 text-lg-start text-center mb-md-15">
+                <ul class="contact-info list-unstyled mb-0">
+                  <li class="d-inline-block text-para">
+                    <i class="ri-phone-fill"></i
+                    ><a href="tel:12152231527">(021) 223-1527</a> to get a
+                    quote
+                  </li>
+                </ul>
+              </div>
+              <div class="col-lg-7">
+                <div
+                  class="d-flex flex-wrap align-items-center justify-content-lg-end justify-content-center"
+                >
+                  <ul
+                    class="contact-info list-unstyled text-md-start text-center mb-0"
+                  >
+                    <li class="d-inline-block text-para">
+                      <i class="ri-time-line"></i>Opening Hour : 10:00am - 8:00
+                      pm
+                    </li>
+                  </ul>
+                  <div class="select_lang position-relative">
+                    <i class="ri-global-line"></i>
+                    <select class="border-0 text-para">
+                      <option value="1">En</option>
+                      <option value="2">Ar</option>
+                      <option value="3">Fr</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="container-fluid d-flex justify-content-between align-items-center"
+        >
+          <a href="index.html" class="logo d-lg-block d-lg-none">
+            <img
+              src="assets/img/Logo_Biru.png"
+              alt="Logo"
+              class="logo-light"
+            />
+            <img
+              src="assets/img/Logo_Putih.png"
+              alt="Logo"
+              class="logo-dark"
+            />
+          </a>
+          <div class="menu-area">
+            <div class="overlay"></div>
+            <nav class="menu">
+              <div class="menu-mobile-header">
+                <button
+                  type="button"
+                  class="menu-mobile-arrow bg-transparent border-0"
+                >
+                  <i class="ri-arrow-left-s-line"></i>
+                </button>
+                <div class="menu-mobile-title"></div>
+                <button
+                  type="button"
+                  class="menu-mobile-close bg-transparent border-0"
+                >
+                  <i class="ri-close-line"></i>
+                </button>
+              </div>
+              <ul class="menu-section p-0 mb-0">
+                <li class="menu-item-has-children">
+                     <!-- Tambahkan spasi di antara logo -->
+                     <span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <!-- 3 spasi non-breaking -->
+                                 
+                  <a href="index-2.html" >Home</a>
+                </li>
+                <li class="menu-item-has-children">
+                  <a href="about-us.html">About Us</a>
+                </li>
+                <li class="menu-item-has-children">
+                  <a href="make-a-claim.html"
+                    >claim</i></a>
+                </li>
+                <li class="menu-item-has-children">
+                  <a href="faq.html" class="active">Blog</a>
+                </li>
+                <li><a href="contact-us.html">Contact Us</a></li>
+              </ul>
+            </nav>
+          </div>
+          <a href="index.html" class="navbar-brand d-lg-block mx-auto md-none">
+            <img
+              src="assets/img/Logo_Biru_Atas.png"
+              alt="Logo"
+              class="logo-light"
+            />
+            <img
+              src="assets/img/Logo_Putih_Atas.png"
+              alt="Logo"
+              class="logo-dark"
+            />
+          </a>
+          <div
+            class="other-options d-flex flex-wrap align-items-center justify-content-end"
+          >
+            <div class="option-item md-none">
+              <ul class="social-profile style-one list-unstyled mb-0">
+                <li>
+                  <a
+                    href="https://www.facebook.com/"
+                    target="_blank"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-facebook-fill"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.linkedin.com/"
+                    target="_blank"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-linkedin-fill"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.instagram.com/"
+                    target="_blank"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-instagram-fill"></i
+                  ></a>
+                </li>
+                <li>
+                  <a
+                    href="https://x.com/?lang=en"
+                    target="_blank"
+                    class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                    ><i class="ri-twitter-x-line"></i
+                  ></a>
+                </li>
+              </ul>
+            </div>
+            <div class="option-item">
+              <a href="insurance-details.html" class="btn style-two md-none"
+                >Get A Quote
+              </a>
+              <button
+                type="button"
+                class="search-btn p-0 bg-transparent border-0 d-lg-none"
+                data-bs-toggle="modal"
+                data-bs-target="#searchModal"
+              >
+                <i class="ri-search-2-line"></i>
+              </button>
+            </div>
+            <div class="option-item d-lg-none">
+              <button type="button" class="menu-mobile-trigger">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> <!-- Navbar Area End-->
+<!-- Navbar Area End-->
+
+    <!-- Sidebar Start-->
+    <div
+    class="sidebar-wrap offcanvas offcanvas-end border-0"
+    data-bs-backdrop="static"
+    tabindex="-1"
+    id="sidebar-area"
+  >
+    <div class="offcanvas-header">
+      <button
+        type="button"
+        class="close-btn bg-title d-flex flex-column align-items-center justify-content-center rounded-circle p-0 border-0"
+        data-bs-dismiss="offcanvas"
+        aria-label="Tutup"
+      >
+        <i class="ri-close-line"></i>
+      </button>
+    </div>
+    <div class="offcanvas-body position-relative z-1">
+      <img
+        src="assets/img/shape-4.png"
+        alt="Bentuk"
+        class="sidebar-shape position-absolute bottom-0 end-0 z-n1"
+      />
+      <a href="index-5.html" class="logo d-block mb-10">
+        <img
+          src="assets/img/logo-health-insurance-2.png"
+          alt="Logo"
+          class="logo-light"
+        />
+        <img
+          src="assets/img/logo-health-white-2.png"
+          alt="Logo"
+          class="logo-dark"
+        />
+      </a>
+      <p>
+        Asuransi adalah pengaturan finansial yang memberikan perlindungan dan
+        ketenangan pikiran dengan mengalihkan risiko dari individu atau bisnis ke
+        perusahaan asuransi.
+      </p>
+      <div class="ceo-info-wrap d-flex flex-wrap align-items-center mb-50">
+        <div class="ceo-img rounded-circle">
+          <img src="assets/img/ceo.png" alt="CEO" class="rounded-circle" />
+        </div>
+        <div class="ceo-info">
+          <h6 class="fs-16 text-title mb-0 lh-1">Robert Renteria</h6>
+          <span class="fs-14 text-para">Pendiri & CEO</span>
+        </div>
+      </div>
+      <h4 class="fs-20 mb-20">Hubungi Kami</h4>
+      <div class="contact-info-wrap mb-45">
+        <div class="contact-item">
+          <span class="d-block fw-medium text-red lh-1">Hubungi kami: </span>
+          <a href="12152231527">+1 (215) 223-1527</a>
+        </div>
+        <div class="contact-item">
+          <span class="d-block fw-medium text-red lh-1">Email: </span>
+          <a
+            href="/cdn-cgi/l/email-protection#0e7d7b7e7e617c7a4e7d6b697b7c61206d6163"
+            ><span
+              class="__cf_email__"
+              data-cfemail="186b6d6868776a6c586b7d7f6d6a77367b7775"
+              >[email&#160;protected]</span
+            ></a
+          >
+        </div>
+        <div class="contact-item">
+          <span class="d-block fw-medium text-red lh-1">Alamat: </span>
+          <p class="mb-0">23 Wexham Road Yain15 8YE, USA</p>
+        </div>
+        <div class="contact-item">
+          <span class="d-block fw-medium text-red lh-1"
+            >Jam Buka: <span class="text-para">10:00am - 8:00 pm</span>
+          </span>
+        </div>
+      </div>
+      <h4 class="fs-20 mb-25">Ikuti Kami:</h4>
+      <ul class="social-profile style-two list-unstyled mb-0">
+        <li>
+          <a
+            href="https://www.facebook.com/"
+            target="_blank"
+            class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+            ><i class="ri-facebook-fill"></i
+          ></a>
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com/"
+            target="_blank"
+            class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+            ><i class="ri-linkedin-fill"></i
+          ></a>
+        </li>
+        <li>
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+            ><i class="ri-instagram-fill"></i
+          ></a>
+        </li>
+        <li>
+          <a
+            href="https://x.com/?lang=en"
+            target="_blank"
+            class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+            ><i class="ri-twitter-x-line"></i
+          ></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  
+    <!-- Sidebar End-->
+
+    <!-- Start Search Modal -->
+    <div
+      class="modal fade searchModal"
+      id="searchModal"
+      data-bs-backdrop="static"
+      data-bs-keyboard="false"
+      tabindex="-1"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <form>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Search here...."
+            />
+            <button type="submit"><i class="ri-search-2-line"></i></button>
+          </form>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          >
+            <i class="ri-close-large-line"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- End Search Modal -->
+
+    <!-- Breadcrumb Section Start -->
+    <div class="breadcrumb-wrap position-relative">
+      <img
+        src="assets/img/breadcrumb/br-overlay.png"
+        alt="Shape"
+        class="br-overlay position-absolute"
+      />
+      <div class="br-bg bg-13 bg-f"></div>
+      <div class="container-fluid style-three">
+        <div class="row">
+          <div class="col-xl-7 col-lg-6 col-md-8">
+            <h2 class="br-title fw-bold text-title position-relative z-1" style="padding-left: 40px;">
+              Langkah Cerdas untuk Kesejahteraan Jangka Panjang
+            </h2>
+            <ul class="br-menu list-unstyled mb-0 position-relative z-1"style="padding-left: 40px;">
+              <li><a href="index.html" >Home</a></li>
+              <li><a href="blog-right-sidebar.html" >Blog</a></li>
+              <li>Blog Details</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Breadcrumb Section End -->
+
+    <!-- Blog Details Start -->
+    <div class="blog-details-wrap position-relative z-1 ptb-100">
+      <img
+        src="assets/img/shape-3.png"
+        alt="Shape"
+        class="blog-details-shape position-absolute top-0 start-0 z-n1"
+      />
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-4 order-xl-1 order-2">
+            <div class="position-sticky sticky_top">
+              <div class="sidebar">
+                <div class="sidebar-widget bg-albastor">
+                  <h3 class="sidebar-widget-title fs-24 lh-30 position-relative mb-25">
+                    Pencarian
+                  </h3>
+                  <form class="search-box position-relative" action="#">
+                    <input
+                      type="search"
+                      placeholder="Cari..."
+                      class="w-100 bg-white w-100 h-55 text-para round-5"
+                    />
+                    <button
+                      type="submit"
+                      class="position-absolute text-white border-0 round-5 transition"
+                    >
+                      <i class="ri-search-line"></i>
+                    </button>
+                  </form>
+                </div>
+                <div class="sidebar-widget bg-albastor">
+                  <h3 class="sidebar-widget-title fs-24 lh-30 position-relative mb-25">
+                    Kategori Asuransi
+                  </h3>
+                  <ul class="category-list list-unstyled mb-0">
+                    <li>
+                      <a
+                        href="blog-left-sidebar.html"
+                        class="fs-xxl-20 fw-medium"
+                        >Asuransi Kesehatan<i class="ri-arrow-right-line"></i></a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="blog-left-sidebar.html"
+                        class="fs-xxl-20 fw-medium"
+                        >Asuransi Mobil<i class="ri-arrow-right-line"></i></a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="blog-left-sidebar.html"
+                        class="fs-xxl-20 fw-medium"
+                        >Asuransi Jiwa<i class="ri-arrow-right-line"></i></a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="blog-left-sidebar.html"
+                        class="fs-xxl-20 fw-medium"
+                        >Asuransi Rumah<i class="ri-arrow-right-line"></i></a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="blog-left-sidebar.html"
+                        class="fs-xxl-20 fw-medium"
+                        >Asuransi Perjalanan<i class="ri-arrow-right-line"></i></a
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <div class="sidebar-widget bg-albastor">
+                  <h3 class="sidebar-widget-title fs-24 lh-30 position-relative mb-25">
+                    Postingan Terbaru
+                  </h3>
+                  <div class="blog-card-wrap style-three round-15 mb-30 bg-transparent p-0">
+                    <div class="blog-card style-one">
+                      <ul class="blog-metainfo style-three list-unstyled mb-6">
+                        <li>
+                          <i class="ri-user-line"></i>
+                          <a href="posts-by-author.html">Seguro</a>
+                        </li>
+                        <li>
+                          <i class="ri-calendar-line"></i
+                          ><a href="posts-by-date.html">22 Oktober 2024</a>
+                        </li>
+                      </ul>
+                      <h3 class="mb-0">
+                        <a
+                          href="blog-details-left-sidebar.html"
+                          class="hover-anim-orange"
+                          >Cara Mendapatkan Diskon untuk Asuransi Mobil Anda</a
+                        >
+                      </h3>
+                    </div>
+                    <div class="blog-card style-one">
+                      <ul class="blog-metainfo style-three list-unstyled mb-6">
+                        <li>
+                          <i class="ri-user-line"></i>
+                          <a href="posts-by-author.html">Seguro</a>
+                        </li>
+                        <li>
+                          <i class="ri-calendar-line"></i
+                          ><a href="posts-by-date.html">20 Oktober 2024</a>
+                        </li>
+                      </ul>
+                      <h3 class="mb-0">
+                        <a
+                          href="blog-details-left-sidebar.html"
+                          class="hover-anim-orange"
+                          >Mengeksplorasi Pilihan Asuransi Mobil untuk Kendaraan Listrik</a
+                        >
+                      </h3>
+                    </div>
+                    <div class="blog-card style-one">
+                      <ul class="blog-metainfo style-three list-unstyled mb-6">
+                        <li>
+                          <i class="ri-user-line"></i>
+                          <a href="posts-by-author.html">Seguro</a>
+                        </li>
+                        <li>
+                          <i class="ri-calendar-line"></i
+                          ><a href="posts-by-date.html">18 Oktober 2024</a>
+                        </li>
+                      </ul>
+                      <h3 class="mb-0">
+                        <a
+                          href="blog-details-left-sidebar.html"
+                          class="hover-anim-orange"
+                          >Apa yang Harus Diperhatikan dalam Polis Asuransi Mobil</a
+                        >
+                      </h3>
+                    </div>
+                  </div>
+                </div>
+                <div class="sidebar-widget bg-albastor">
+                  <h3 class="sidebar-widget-title fs-24 lh-30 position-relative mb-25">
+                    Sosial
+                  </h3>
+                  <ul class="social-profile style-five list-unstyled mb-0">
+                    <li>
+                      <a
+                        href="https://www.facebook.com"
+                        class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                        ><i class="ri-facebook-fill"></i></a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.linkedin.com"
+                        class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                        ><i class="ri-linkedin-fill"></i></a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://www.instagram.com"
+                        class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                        ><i class="ri-instagram-fill"></i></a
+                      >
+                    </li>
+                    <li>
+                      <a
+                        href="https://x.com/"
+                        class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                        ><i class="ri-twitter-x-line"></i></a
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <div class="sidebar-widget bg-albastor">
+                  <h3 class="sidebar-widget-title fs-24 lh-30 position-relative mb-25">
+                    Tag
+                  </h3>
+                  <ul class="tag-list list-unstyled mb-0">
+                    <li><a href="posts-by-tag.html">Asuransi Jiwa</a></li>
+                    <li><a href="posts-by-tag.html">Asuransi Mobil</a></li>
+                    <li><a href="posts-by-tag.html">Asuransi</a></li>
+                    <li><a href="posts-by-tag.html">Bisnis</a></li>
+                    <li><a href="posts-by-tag.html">Perjalanan</a></li>
+                    <li><a href="posts-by-tag.html">Asuransi Kesehatan</a></li>
+                    <li><a href="posts-by-tag.html">Pendidikan</a></li>
+                  </ul>
+                </div>
+              </div>              
+              <div
+                class="contact-box position-relative z-1 d-flex flex-column justify-content-end mt-50"
+              >
+                <div class="contact-content text-center position-relative z-1">
+                  <h3 class="fs-24 lh-30 text-white mb-20 fw-semibold">
+                    PUNYA BANYAK PERTANYAAN ?
+                  </h3>
+                  <h6 class="text-white fs-20 fw-medium mb-1">Hubungi :</h6>
+                  <a href="tel:12152231527" class="text-white fs-24 fw-semibold"
+                    >+1 (215) 223-1527</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-xxl-7 offset-xxl-1 col-xl-8 order-xxl-2 order-xl-2 order-1"
+          >
+          <div class="blog-desc">
+            <div class="single-img mb-20">
+                <img src="assets/img/blog/1 (1).jpg" alt="Single Blog" />
+            </div>
+            <ul class="blog-metainfo style-three list-unstyled mb-6">
+                <li>
+                    <i class="ri-user-line"></i>
+                    <a href="posts-by-author.html">Ferdy</a>
+                </li>
+                <li>
+                    <i class="ri-calendar-line"></i>
+                    <a href="posts-by-date.html">15 Januari 2025</a>
+                </li>
+            </ul>
+            <div class="single-para">
+                <h1>Asuransi Kesehatan: Langkah Cerdas untuk Kesejahteraan Jangka Panjang</h1>
+                <p>
+                    Kesehatan adalah aset paling berharga dalam hidup kita. Namun, meskipun kita sering menganggapnya sebagai hal yang akan selalu ada, kenyataannya adalah kita tak bisa memprediksi kapan masalah kesehatan akan datang. Di sinilah peran asuransi kesehatan menjadi sangat penting, tidak hanya sebagai perlindungan finansial, tetapi juga sebagai investasi terbaik untuk menjaga kesejahteraan jangka panjang.
+                </p>
+            </div>
+            <div class="single-para">
+                <h2>Mengapa Kesehatan Begitu Berharga?</h2>
+                <p>
+                    Ketika berbicara tentang kesehatan, kita mulai menyadari bahwa menjaga kesehatan bukan hanya soal rutin berolahraga atau makan makanan sehat, tetapi juga tentang kesiapan menghadapi kondisi tak terduga. Masalah kesehatan bisa datang kapan saja, dan biaya medis yang tinggi sering kali menjadi beban yang sulit dihadapi tanpa persiapan.
+                </p>
+            </div>
+            <div class="single-para">
+                <h2>Asuransi Kesehatan sebagai Perlindungan Finansial</h2>
+                <p>
+                    Biaya pengobatan yang semakin tinggi menjadi salah satu tantangan terbesar di dunia kesehatan saat ini. Dengan memiliki asuransi kesehatan, Anda mendapatkan perlindungan finansial yang sangat berarti. Asuransi ini akan menanggung sebagian besar biaya medis yang Anda perlukan, mulai dari rawat jalan, rawat inap, hingga prosedur medis lainnya.
+                </p>
+            </div>
+            <div class="single-para">
+                <h2>Kenapa Asuransi Kesehatan Adalah Sebuah Investasi?</h2>
+                <p>
+                    Asuransi kesehatan adalah investasi dalam bentuk perlindungan diri Anda sendiri. Dengan membayar premi secara rutin, Anda memastikan bahwa Anda memiliki akses ke perawatan medis terbaik tanpa harus khawatir soal biaya.
+                </p>
+            </div>
+            <div class="single-para">
+                <h2>Melindungi Keluarga Anda dengan Asuransi Kesehatan</h2>
+                <p>
+                    Asuransi kesehatan bukan hanya tentang melindungi diri Anda, tetapi juga keluarga tercinta. Dengan asuransi kesehatan, Anda bisa memberikan perlindungan kepada keluarga tanpa khawatir akan kesulitan finansial di tengah situasi yang penuh tekanan.
+                </p>
+            </div>
+            <div class="single-para">
+                <h2>Asuransi Kesehatan Adalah Langkah Cerdas di Era Modern</h2>
+                <p>
+                    Di era modern ini, akses terhadap layanan kesehatan semakin beragam dan semakin mahal. Asuransi kesehatan hadir sebagai solusi cerdas untuk menghadapi tantangan ini, memberikan perlindungan yang Anda butuhkan untuk menghadapi masalah kesehatan yang tak terduga.
+                </p>
+            </div>
+            <div class="single-para">
+                <h2>Asuransi Kesehatan Menjaga Kesehatan Mental Anda</h2>
+                <p>
+                    Kesehatan tidak hanya terbatas pada fisik, tetapi juga mental. Dengan asuransi kesehatan, Anda dapat lebih tenang dalam menghadapi proses perawatan tanpa merasa tertekan oleh biaya medis yang tinggi.
+                </p>
+            </div>
+            <div class="wp-blockquote bg-lilac">
+                <p class="fs-18 fw-medium text-title mb-3">
+                    “Asuransi kesehatan bukan sekadar biaya yang Anda bayarkan setiap bulan. Ia adalah investasi berharga yang melindungi Anda dan keluarga dari risiko finansial akibat masalah kesehatan.”
+                </p>
+                <h6 class="text-blue fs-24 mb-0">Wilbur Govan</h6>
+            </div>
+            <div class="single-para">
+                <p>
+                    Asuransi kesehatan adalah investasi terbaik yang tak ternilai harganya. Dengan memiliki asuransi kesehatan, Anda tidak hanya mempersiapkan diri untuk menghadapi biaya medis, tetapi juga memberikan perlindungan kepada diri Anda dan orang-orang yang Anda sayangi.
+                </p>
+            </div>
+        </div>
+        
+            <div class="post-metaoption">
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="post-tag d-flex fle-wrap align-items-center">
+                    <span class="text-title fs-xxl-18 fw-medium">Tags:</span>
+                    <ul class="tag-list style-two list-unstyled mt-0 mb-0">
+                      <li><a href="posts-by-tag.html">Home Insurance</a></li>
+                      <li><a href="posts-by-tag.html">Insurance</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div
+                    class="post-share d-flex fle-wrap align-items-center justify-content-md-end"
+                  >
+                    <span class="text-title fs-xxl-18 fw-medium">Share:</span>
+                    <ul class="social-profile style-five list-unstyled mb-0">
+                      <li>
+                        <a
+                          href="https://www.facebook.com"
+                          class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                          ><i class="ri-facebook-fill"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a
+                          href="https://www.linkedin.com"
+                          class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                          ><i class="ri-linkedin-fill"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a
+                          href="https://www.instagram.com"
+                          class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                          ><i class="ri-instagram-fill"></i
+                        ></a>
+                      </li>
+                      <li>
+                        <a
+                          href="https://x.com/"
+                          class="d-flex flex-column align-items-center justify-content-center rounded-circle"
+                          ><i class="ri-twitter-x-line"></i
+                        ></a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="post-pagination d-flex flex-wrap align-items-center justify-content-between pb-100">
+              <a href="blog-details-right-sidebar.html" class="prev-post fs-xxl-18">
+                <i class="ri-arrow-left-line"></i> Post Sebelumnya
+              </a>
+              <a href="blog-details-right-sidebar.html" class="next-post fs-xxl-18">
+                Post Selanjutnya <i class="ri-arrow-right-line"></i>
+              </a>
+            </div>
+            <div class="section-title style-four mb-30">
+              <h2 class="text-title mb-0">03 Komentar</h2>
+            </div>
+            <div class="comment-item-wrap pb-100">
+              <div class="comment-item d-flex flex-wrap round-5">
+                <div class="comment-author w-100 d-flex flex-wrap align-items-center">
+                  <div class="comment-author-img rounded-circle">
+                    <img src="assets/img/clients/client-1.png" alt="Image" class="rounded-circle" />
+                  </div>
+                  <div class="comment-author-info">
+                    <h5 class="fs-16 font-medium">Anny Fragnance</h5>
+                    <span>3 minggu yang lalu</span>
+                  </div>
+                </div>
+                <p class="comment-text text-tandora">
+                  Asuransi kesehatan memang langkah cerdas untuk menjaga kesejahteraan jangka panjang. Dengan melindungi diri dari berbagai risiko kesehatan, kita dapat lebih tenang dalam menghadapi ketidakpastian di masa depan.
+                </p>
+                <a href="#cmt-form" class="link style-two reply-btn">Balas<i class="ri-arrow-right-line"></i></a>
+              </div>
+              <div class="comment-item d-flex flex-wrap round-5 reply">
+                <div class="comment-author w-100 d-flex flex-wrap align-items-center">
+                  <div class="comment-author-img rounded-circle">
+                    <img src="assets/img/clients/client-2.png" alt="Image" class="rounded-circle" />
+                  </div>
+                  <div class="comment-author-info">
+                    <h5 class="fs-16 font-medium">Loren Watson</h5>
+                    <span>2 minggu yang lalu</span>
+                  </div>
+                </div>
+                <p class="comment-text text-tandora">
+                  Saya setuju, terutama di masa sekarang ini. Asuransi kesehatan menjadi sangat penting untuk memastikan bahwa kita tidak terjebak dalam masalah keuangan akibat biaya medis yang tinggi.
+                </p>
+              </div>
+              <div class="comment-item d-flex flex-wrap">
+                <div class="comment-author w-100 d-flex flex-wrap align-items-center">
+                  <div class="comment-author-img rounded-circle">
+                    <img src="assets/img/clients/client-3.png" alt="Image" class="rounded-circle" />
+                  </div>
+                  <div class="comment-author-info">
+                    <h5 class="fs-16 font-medium">Walter White</h5>
+                    <span>1 minggu yang lalu</span>
+                  </div>
+                </div>
+                <p class="comment-text text-tandora">
+                  Asuransi kesehatan memang harus menjadi prioritas, apalagi jika kita mempertimbangkan pentingnya menjaga kesehatan tubuh untuk mencegah penyakit serius di masa depan.
+                </p>
+                <a href="#cmt-form" class="link style-two reply-btn">Balas<i class="ri-arrow-right-line"></i></a>
+              </div>
+            </div>
+            
+            <div class="section-title style-four">
+              <h2 class="text-title mb-0">Tinggalkan Komentar</h2>
+              <p class="mb-30">
+                Alamat email Anda tidak akan dipublikasikan. Kolom yang wajib diisi
+                ditandai.
+              </p>
+            </div>
+            <form action="#" class="comment-form" id="cmt-form">
+              <div class="form-group position-relative mb-20">
+                <label class="d-block mb-1" for="name">Nama*</label>
+                <input
+                  type="text"
+                  name="name"
+                  id="name"
+                  required
+                  class="bg-transparent round-5 text-para h-55"
+                />
+              </div>
+              <div class="form-group mb-20">
+                <label class="d-block mb-1" for="email">Email*</label>
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  required
+                  class="bg-transparent round-5 text-para h-55"
+                />
+              </div>
+              <div class="form-group mb-20">
+                <label class="d-block mb-1" for="url">Situs Web Anda</label>
+                <input
+                  type="url"
+                  name="url"
+                  id="url"
+                  required
+                  class="bg-transparent round-5 text-para h-55"
+                />
+              </div>
+              <div class="form-group mb-20">
+                <label class="d-block mb-1" for="messages">Komentar</label>
+                <textarea
+                  name="messages"
+                  id="messages"
+                  cols="30"
+                  rows="10"
+                  placeholder="Tulis komentar Anda di sini.."
+                  class="bg-transparent round-5 text-para resize-0"
+                ></textarea>
+              </div>
+              <div class="form-check checkbox mb-25">
+                <input class="form-check-input" type="checkbox" id="test_2" />
+                <label class="form-check-label" for="test_2">
+                  Simpan nama, email, dan situs web saya di browser ini untuk komentar
+                  berikutnya.
+                </label>
+              </div>
+              <div class="col-xl-5 col-md-6">
+                <button class="btn style-two">Kirim Komentar</button>
+              </div>
+            </form>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Blog Details End -->
+
+    <!-- Social Profile Start -->
+    <ul
+      class="social-link style-one list-unstyled d-flex flex-wrap align-items-center mb-0"
+    >
+      <li>
+        <a
+          href="https://www.facebook.com/"
+          target="_blank"
+          class="d-block text-white w-100"
+          ><i class="ri-facebook-fill"></i>Facebook</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://x.com/?lang=en"
+          target="_blank"
+          class="d-block text-white w-100"
+          ><i class="ri-twitter-x-line"></i>Twitter</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://www.instagram.com/"
+          target="_blank"
+          class="d-block text-white w-100"
+          ><i class="ri-instagram-fill"></i>Instagram</a
+        >
+      </li>
+      <li>
+        <a
+          href="https://www.linkedin.com/"
+          target="_blank"
+          class="d-block text-white w-100"
+          ><i class="ri-linkedin-fill"></i>Linkedin</a
+        >
+      </li>
+    </ul>
+    <!-- Social Profile End -->
+
+    <!-- Footer Start -->
+    <footer class="footer-wrap style-one bg-gray">
+        <div class="container pt-100 pb-70">
+            <div class="row">
+                <div class="col-xl-5 col-lg-5 col-md-6 pe-xxl-4">
+                    <div class="footer-widget mb-30">
+                        <a href="index.html" class="logo d-block mb-25">
+                                <img src="assets/img/Logo_Biru.png" alt="Logo" class="logo-light">
+                                <img src="assets/img/Logo_Putih.png" alt="Logo" class="logo-dark">
+                            </a>
+                        <p class="comp-info mb-32">Asuransi kesehatan adalah produk keuangan yang melindungi individu dalam hal kecelakaan, pencurian, atau kehilangan lainnya yang melibatkan kendaraan bermotor, dan cakupan bisnis dilakukan untuk memberikan perlindungan.</p>
+                        <ul class="social-profile style-two list-unstyled mb-0">
+                            <li><a href="https://www.facebook.com" class="d-flex flex-column align-items-center justify-content-center rounded-circle"><i class="ri-facebook-fill"></i></a></li>
+                            <li><a href="https://www.linkedin.com" class="d-flex flex-column align-items-center justify-content-center rounded-circle"><i class="ri-linkedin-fill"></i></a></li>
+                            <li><a href="https://www.instagram.com" class="d-flex flex-column align-items-center justify-content-center rounded-circle"><i class="ri-instagram-fill"></i></a></li>
+                            <li><a href="https://x.com/" class="d-flex flex-column align-items-center justify-content-center rounded-circle"><i class="ri-twitter-x-line"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-2 offset-xl-1 col-md-3 ps-xxl-13">
+                    <div class="footer-widget mb-30">
+                        <h3 class="footer-widget-title fs-24 text-titleTwo mb-36">Asuransi</h3>
+                        <ul class="footer-menu style-two list-unstyled">
+                            <li><a href="service-details.html">Asuransi Mobil</a></li>
+  <li><a href="service-details.html">Asuransi Kesehatan</a></li>
+  <li><a href="service-details.html">Asuransi Rumah</a></li>
+  <li><a href="service-details.html">Asuransi Perjalanan</a></li>
+  <li><a href="service-details.html">Asuransi Jiwa</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xl-3 offset-xl-1 col-md-3 ps-xxl-13">
+                    <div class="footer-widget mb-30">
+                        <h3 class="footer-widget-title fs-24 text-titleTwo mb-36">Hubungi Kami</h3>
+                        <ul class="contact-info style-two list-unstyled">
+                            <li>
+                                <span class="fw-medium d-block text-blue">Telepon :</span>
+                                <a href="tel:12152231527">(021) 223-1527</a>
+                            </li>
+                            <li>
+                                <span class="fw-medium d-block text-blue">Email :</span>
+                                <a href="/cdn-cgi/l/email-protection#cebdbbbebea1bcba8ebdaba9bbbca1e0ada1a3"><span class="__cf_email__" data-cfemail="7d0e080d0d120f093d0e181a080f12531e1210">[email&#160;protected]</span></a>
+                            </li>
+                            <li>
+                                <span class="fw-medium d-block text-blue">Alamat :</span>
+                                <p class="mb-0">Bsd Citi, Tangerang Selatan, Banten</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p class="copyright-text mb-0 text-md-start text-center"><i class="ri-copyright-line"></i><span class="text-blue">securein</span> Is Proudly Owned By <a href="https://dcliq.id/" target="_blank" class="link style-two">Dcliq Digital Marketing Agency</a></p>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="footer-bottom-menu style-two list-unstyled text-md-end text-center mb-0">
+                            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                            <li><a href="terms-conditions.html">Terms Of Use</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <div id="progress-wrap" class="progress-wrap style-two">
+      <svg
+        class="progress-circle svg-content"
+        width="100%"
+        height="100%"
+        viewBox="-1 -1 102 102"
+      >
+        <path
+          id="progress-path"
+          d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+        />
+      </svg>
+    </div>
+
+    <!-- Link of JS files -->
+    <script
+      data-cfasync="false"
+      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/megamenu.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/fslightbox.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/scrollTrigger.min.js"></script>
+    <script src="assets/js/SplitText.min.js"></script>
+    <script src="assets/js/customEase.js"></script>
+    <script src="assets/js/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
